@@ -1,0 +1,377 @@
+// =====================================================================================
+// HOME CREDIT RISK ANALYTICS - POWER BI MEASURES (DAX)
+//
+// WHAT THIS FILE IS
+//   The whole measure layer in one script. Every visual in the report should use these measures
+//   instead of raw columns, so a number can never differ between pages.
+//
+// SET-UP (once, in Power BI Desktop)
+//   1. The 7 warehouse tables are imported and the 6 relationships exist (dimension -> fact, 1:*, single direction).
+//   2. Create the measures table:  Home > Enter data > leave one blank column > name the table  _Measures  > Load.
+//      Then hide the blank column.
+//   3. Create the sample-size slider table:  Modeling > New table, paste this one line:
+//          Min Sample Size = GENERATESERIES ( 0, 2000, 50 )
+//      (Add its column as a slicer on the pages; the default minimum is 100 applications.)
+//   4. Open DAX query view (icon on the left), paste THIS WHOLE FILE.
+//   5. Click "Run" first. The result tabs at the bottom are the checks: compare them with the
+//      "EXPECT" comments. If they match, click "Update model with changes" at the top of the DEFINE
+//      block to add all the measures to the model in one go.
+//   6. In Model view, multi-select measures and set formats (see measure_catalog.csv):
+//      counts #,0 | rates and shares 0.0% | Risk Index 0.00"x" | amounts #,0
+//
+// NOTE: NOT TESTED INSIDE POWER BI YET. Treat the EXPECT comments as the acceptance test.
+// =====================================================================================
+
+DEFINE
+
+    // ============================ 1. CORE ============================
+    MEASURE '_Measures'[Applications] =
+        COUNTROWS ( Fact_LoanApplications )
+
+    MEASURE '_Measures'[Difficulty Cases] =
+        SUM ( Fact_LoanApplications[PaymentDifficultyFlag] )
+
+    MEASURE '_Measures'[Difficulty Rate] =
+        DIVIDE ( [Difficulty Cases], [Applications] )
+
+
+    // ================ 2. PORTFOLIO BASELINE (ignores every slicer and filter) ================
+    MEASURE '_Measures'[Portfolio Applications] =
+        CALCULATE (
+            [Applications],
+            REMOVEFILTERS ( Fact_LoanApplications ),
+            REMOVEFILTERS ( Dim_Customer ),
+            REMOVEFILTERS ( Dim_Household ),
+            REMOVEFILTERS ( Dim_Employment ),
+            REMOVEFILTERS ( Dim_Organization ),
+            REMOVEFILTERS ( Dim_LoanProfile ),
+            REMOVEFILTERS ( Dim_RiskAndHistory )
+        )
+
+    MEASURE '_Measures'[Portfolio Difficulty Cases] =
+        CALCULATE (
+            [Difficulty Cases],
+            REMOVEFILTERS ( Fact_LoanApplications ),
+            REMOVEFILTERS ( Dim_Customer ),
+            REMOVEFILTERS ( Dim_Household ),
+            REMOVEFILTERS ( Dim_Employment ),
+            REMOVEFILTERS ( Dim_Organization ),
+            REMOVEFILTERS ( Dim_LoanProfile ),
+            REMOVEFILTERS ( Dim_RiskAndHistory )
+        )
+
+    // Use this as the reference line on every rate chart.
+    MEASURE '_Measures'[Portfolio Difficulty Rate] =
+        DIVIDE ( [Portfolio Difficulty Cases], [Portfolio Applications] )
+
+
+    // ============================ 3. COMPARISON WITH THE PORTFOLIO ============================
+    // 1.00x = same as the portfolio, 1.50x = 50% higher.
+    MEASURE '_Measures'[Risk Index] =
+        DIVIDE ( [Difficulty Rate], [Portfolio Difficulty Rate] )
+
+    // Percentage-point gap, e.g. +6.1 means six points above the portfolio rate.
+    MEASURE '_Measures'[Rate Gap vs Portfolio (pp)] =
+        ( [Difficulty Rate] - [Portfolio Difficulty Rate] ) * 100
+
+    // Cases the segment would have if it had the portfolio rate.
+    MEASURE '_Measures'[Expected Cases] =
+        [Applications] * [Portfolio Difficulty Rate]
+
+    // Cases ABOVE that expectation: combines rate and volume (this ranks where the problem is).
+    MEASURE '_Measures'[Excess Cases] =
+        [Difficulty Cases] - [Expected Cases]
+
+
+    // ============================ 4. SHARES (within the visual's total) ============================
+    MEASURE '_Measures'[Share of Applications] =
+        DIVIDE ( [Applications], CALCULATE ( [Applications], ALLSELECTED () ) )
+
+    MEASURE '_Measures'[Share of Cases] =
+        DIVIDE ( [Difficulty Cases], CALCULATE ( [Difficulty Cases], ALLSELECTED () ) )
+
+
+    // ============================ 5. RELIABILITY (small groups, uncertainty) ============================
+    // 95% Wilson confidence interval for the difficulty rate. Use as error bars.
+    MEASURE '_Measures'[Rate CI Low] =
+        VAR N = [Applications]
+        VAR P = [Difficulty Rate]
+        VAR Z = 1.96
+        VAR Denom = 1 + DIVIDE ( Z ^ 2, N )
+        VAR Centre = ( P + DIVIDE ( Z ^ 2, 2 * N ) ) / Denom
+        VAR Half = Z * SQRT ( DIVIDE ( P * ( 1 - P ), N ) + DIVIDE ( Z ^ 2, 4 * N ^ 2 ) ) / Denom
+        RETURN
+            IF ( N > 0, Centre - Half )
+
+    MEASURE '_Measures'[Rate CI High] =
+        VAR N = [Applications]
+        VAR P = [Difficulty Rate]
+        VAR Z = 1.96
+        VAR Denom = 1 + DIVIDE ( Z ^ 2, N )
+        VAR Centre = ( P + DIVIDE ( Z ^ 2, 2 * N ) ) / Denom
+        VAR Half = Z * SQRT ( DIVIDE ( P * ( 1 - P ), N ) + DIVIDE ( Z ^ 2, 4 * N ^ 2 ) ) / Denom
+        RETURN
+            IF ( N > 0, Centre + Half )
+
+    // Minimum group size chosen with the slider (default 100).
+    MEASURE '_Measures'[Min Sample Size Value] =
+        SELECTEDVALUE ( 'Min Sample Size'[Min Sample Size], 100 )
+
+    MEASURE '_Measures'[Is Reliable] =
+        IF ( [Applications] >= [Min Sample Size Value], 1, 0 )
+
+    // Use THIS (not Difficulty Rate) on charts: tiny groups show blank instead of a misleading rate.
+    MEASURE '_Measures'[Difficulty Rate (Reliable)] =
+        IF ( [Is Reliable] = 1, [Difficulty Rate] )
+
+    // A segment is flagged "higher risk" only if it is big enough, statistically above the portfolio
+    // rate, AND at least 20% higher (same rule as the Python prominence scorecard).
+    MEASURE '_Measures'[Is High Risk Segment] =
+        IF (
+            [Is Reliable] = 1
+                && [Rate CI Low] > [Portfolio Difficulty Rate]
+                && [Difficulty Rate] >= 1.2 * [Portfolio Difficulty Rate],
+            1,
+            0
+        )
+
+    MEASURE '_Measures'[Excess Cases (High Risk Only)] =
+        IF ( [Is High Risk Segment] = 1, [Excess Cases] )
+
+    // For "Format by field value" on bars:
+    //   red = reliably and meaningfully above average | teal = reliably below | grey = not distinguishable
+    //   light grey = group too small
+    MEASURE '_Measures'[Segment Color] =
+        SWITCH (
+            TRUE (),
+            [Is Reliable] = 0, "#D5D9DB",
+            [Is High Risk Segment] = 1, "#E76F51",
+            [Rate CI High] < [Portfolio Difficulty Rate], "#2A9D8F",
+            "#9DB7BD"
+        )
+
+    // Tooltip helpers
+    MEASURE '_Measures'[Rate Label] =
+        FORMAT ( [Difficulty Rate], "0.0%" ) & "  (n = " & FORMAT ( [Applications], "#,0" ) & ")"
+
+    MEASURE '_Measures'[Rate Interval Label] =
+        IF (
+            [Applications] > 0,
+            FORMAT ( [Rate CI Low], "0.0%" ) & " to " & FORMAT ( [Rate CI High], "0.0%" )
+        )
+
+    MEASURE '_Measures'[Sample Size Note] =
+        IF (
+            [Applications] < [Min Sample Size Value],
+            "Only " & FORMAT ( [Applications], "#,0" ) & " applications: too few for a reliable rate"
+        )
+
+
+    // ============================ 6. EXECUTIVE KPIs ============================
+    MEASURE '_Measures'[Average Loan Amount] =
+        AVERAGE ( Fact_LoanApplications[LoanAmount] )
+
+    MEASURE '_Measures'[Median Loan Amount] =
+        MEDIAN ( Fact_LoanApplications[LoanAmount] )
+
+    // Median, because one income of 117M would distort an average.
+    MEASURE '_Measures'[Median Income] =
+        MEDIAN ( Fact_LoanApplications[IncomeAmount] )
+
+    MEASURE '_Measures'[Average Income (Capped)] =
+        AVERAGE ( Fact_LoanApplications[IncomeAmountCapped] )
+
+    MEASURE '_Measures'[Median Credit to Income] =
+        MEDIAN ( Fact_LoanApplications[CreditToIncomeRatio] )
+
+    MEASURE '_Measures'[Median Age] =
+        MEDIAN ( Fact_LoanApplications[AgeYears] )
+
+    MEASURE '_Measures'[% With Bureau History] =
+        DIVIDE ( CALCULATE ( [Applications], Fact_LoanApplications[BureauCreditCount] > 0 ), [Applications] )
+
+    MEASURE '_Measures'[% With Previous Applications] =
+        DIVIDE ( CALCULATE ( [Applications], Fact_LoanApplications[PreviousApplicationCount] > 0 ), [Applications] )
+
+    // "History" = at least one installment with a recorded payment (matches the 'No installment history' group).
+    MEASURE '_Measures'[% With Installment History] =
+        DIVIDE (
+            CALCULATE (
+                [Applications],
+                FILTER (
+                    Fact_LoanApplications,
+                    Fact_LoanApplications[InstallmentCount] > Fact_LoanApplications[InstallmentNoPaymentCount]
+                )
+            ),
+            [Applications]
+        )
+
+
+    // ============================ 7. HISTORY AGGREGATES (ratio of sums, never sum of ratios) ============================
+    MEASURE '_Measures'[Installment Late Share] =
+        DIVIDE (
+            SUM ( Fact_LoanApplications[InstallmentLateCount] ),
+            SUM ( Fact_LoanApplications[InstallmentCount] ) - SUM ( Fact_LoanApplications[InstallmentNoPaymentCount] )
+        )
+
+    MEASURE '_Measures'[Previous Refusal Share] =
+        DIVIDE (
+            SUM ( Fact_LoanApplications[PreviousRefusedCount] ),
+            SUM ( Fact_LoanApplications[PreviousApplicationCount] )
+        )
+
+    MEASURE '_Measures'[Bureau Debt to Credit] =
+        DIVIDE (
+            SUM ( Fact_LoanApplications[BureauTotalDebt] ),
+            SUM ( Fact_LoanApplications[BureauTotalCredit] )
+        )
+
+
+    // ============================ 8. FINDING-STYLE TITLES (dynamic text for chart titles) ============================
+    // Chart titles should state the finding. Bind these with Title > fx > Field value.
+    MEASURE '_Measures'[Title - Overview] =
+        FORMAT ( [Applications], "#,0" ) & " applications | "
+            & FORMAT ( [Difficulty Cases], "#,0" ) & " difficulty cases | "
+            & FORMAT ( [Difficulty Rate], "0.0%" ) & " difficulty rate"
+
+    MEASURE '_Measures'[Title - Late Payment] =
+        VAR LateSet = { "Late in 10-30%", "Late in over 30%" }
+        VAR AppsLate = CALCULATE ( [Applications], Dim_RiskAndHistory[InstallmentLateGroup] IN LateSet )
+        VAR AppsAll = CALCULATE ( [Applications], ALL ( Dim_RiskAndHistory[InstallmentLateGroup] ) )
+        VAR CasesLate = CALCULATE ( [Difficulty Cases], Dim_RiskAndHistory[InstallmentLateGroup] IN LateSet )
+        VAR CasesAll = CALCULATE ( [Difficulty Cases], ALL ( Dim_RiskAndHistory[InstallmentLateGroup] ) )
+        RETURN
+            "Customers late in over 10% of installments are " & FORMAT ( DIVIDE ( AppsLate, AppsAll ), "0%" )
+                & " of applications but " & FORMAT ( DIVIDE ( CasesLate, CasesAll ), "0%" ) & " of difficulty cases"
+
+    MEASURE '_Measures'[Title - Refusals] =
+        VAR RateMR =
+            CALCULATE ( [Difficulty Rate], Dim_RiskAndHistory[PreviousRefusalGroup] = "Mostly refused" )
+        RETURN
+            "Applicants who were mostly refused before have a " & FORMAT ( RateMR, "0.0%" ) & " difficulty rate, "
+                & FORMAT ( DIVIDE ( RateMR, [Portfolio Difficulty Rate] ), "0.0" ) & "x the portfolio rate"
+
+    MEASURE '_Measures'[Title - No Bureau Record] =
+        VAR AppsNB = CALCULATE ( [Applications], Dim_RiskAndHistory[BureauHistoryGroup] = "No bureau record" )
+        VAR AppsAll = CALCULATE ( [Applications], ALL ( Dim_RiskAndHistory[BureauHistoryGroup] ) )
+        VAR CasesNB = CALCULATE ( [Difficulty Cases], Dim_RiskAndHistory[BureauHistoryGroup] = "No bureau record" )
+        VAR CasesAll = CALCULATE ( [Difficulty Cases], ALL ( Dim_RiskAndHistory[BureauHistoryGroup] ) )
+        RETURN
+            "Applicants with no bureau record are " & FORMAT ( DIVIDE ( AppsNB, AppsAll ), "0%" )
+                & " of applications but " & FORMAT ( DIVIDE ( CasesNB, CasesAll ), "0%" ) & " of difficulty cases"
+
+    MEASURE '_Measures'[Title - Occupation] =
+        VAR RateL = CALCULATE ( [Difficulty Rate], Dim_Employment[OccupationType] = "Laborers" )
+        VAR CasesL = CALCULATE ( [Difficulty Cases], Dim_Employment[OccupationType] = "Laborers" )
+        VAR CasesAll = CALCULATE ( [Difficulty Cases], ALL ( Dim_Employment[OccupationType] ) )
+        RETURN
+            "Laborers are " & FORMAT ( DIVIDE ( CasesL, CasesAll ), "0%" ) & " of difficulty cases, with a "
+                & FORMAT ( RateL, "0.0%" ) & " rate versus " & FORMAT ( [Portfolio Difficulty Rate], "0.0%" ) & " overall"
+
+    // Age is a protected-type attribute: this title DESCRIBES, it does not recommend acting on age.
+    MEASURE '_Measures'[Title - Age] =
+        VAR RateA = CALCULATE ( [Difficulty Rate], Dim_Customer[AgeGroup] = "25-34" )
+        VAR CasesA = CALCULATE ( [Difficulty Cases], Dim_Customer[AgeGroup] = "25-34" )
+        VAR CasesAll = CALCULATE ( [Difficulty Cases], ALL ( Dim_Customer[AgeGroup] ) )
+        RETURN
+            "Applicants aged 25-34 are " & FORMAT ( DIVIDE ( CasesA, CasesAll ), "0%" ) & " of difficulty cases, with a "
+                & FORMAT ( RateA, "0.0%" ) & " rate versus " & FORMAT ( [Portfolio Difficulty Rate], "0.0%" ) & " overall"
+
+
+// =====================================================================================
+// ACCEPTANCE TESTS - run these; every result must match the EXPECT comments.
+// These numbers were verified earlier in SQL and Python, so a match proves the whole chain
+// (staging -> views -> warehouse -> Power BI model -> measures).
+// =====================================================================================
+
+// TEST 1 - headline KPIs (no filters)
+EVALUATE
+ROW (
+    "Applications", [Applications],                              // EXPECT 307,511
+    "Difficulty Cases", [Difficulty Cases],                      // EXPECT 24,825
+    "Difficulty Rate", [Difficulty Rate],                        // EXPECT 0.0807
+    "Portfolio Rate", [Portfolio Difficulty Rate],               // EXPECT 0.0807
+    "CI Low", [Rate CI Low],                                     // EXPECT about 0.0798
+    "CI High", [Rate CI High],                                   // EXPECT about 0.0817
+    "Average Loan", [Average Loan Amount],                       // EXPECT about 599,026
+    "Median Loan", [Median Loan Amount],                         // EXPECT 513,531
+    "Median Income", [Median Income],                            // EXPECT 147,150
+    "Median Age", [Median Age],                                  // EXPECT about 43.1
+    "% Bureau History", [% With Bureau History],                 // EXPECT 0.8568  (263,491 applicants)
+    "% Previous Applications", [% With Previous Applications],   // EXPECT 0.9465  (291,057 applicants)
+    "% Installment History", [% With Installment History]        // EXPECT 0.9484  (291,635 applicants)
+)
+
+// TEST 2 - finding-style titles
+EVALUATE
+ROW (
+    "Overview", [Title - Overview],              // EXPECT 307,511 applications | 24,825 difficulty cases | 8.1% difficulty rate
+    "Late payment", [Title - Late Payment],      // EXPECT ... are 26% of applications but 35% of difficulty cases
+    "Refusals", [Title - Refusals],              // EXPECT ... 14.2% difficulty rate, 1.8x the portfolio rate
+    "No bureau", [Title - No Bureau Record],     // EXPECT ... are 14% of applications but 18% of difficulty cases
+    "Occupation", [Title - Occupation],          // EXPECT Laborers ... about 24% of cases, about 10.6% rate versus 8.1% overall
+    "Age", [Title - Age]                         // EXPECT 25-34 ... about 31% of cases, about 10.7% rate versus 8.1% overall
+)
+
+// TEST 3 - income band (same numbers as your first SQL validation)
+EVALUATE
+SUMMARIZECOLUMNS (
+    Dim_LoanProfile[IncomeBandSort],
+    Dim_LoanProfile[IncomeBand],
+    "Applications", [Applications],
+    "Cases", [Difficulty Cases],
+    "Rate", [Difficulty Rate]
+)
+ORDER BY Dim_LoanProfile[IncomeBandSort]
+// EXPECT  Under 90K    35,439   2,890   8.15%
+//         90K-135K     78,238   6,717   8.59%
+//         135K-180K    77,188   6,565   8.51%
+//         180K-270K    78,658   6,235   7.93%
+//         270K+        37,988   2,418   6.37%
+
+// TEST 4 - previous refusals
+EVALUATE
+SUMMARIZECOLUMNS (
+    Dim_RiskAndHistory[PreviousRefusalSort],
+    Dim_RiskAndHistory[PreviousRefusalGroup],
+    "Applications", [Applications],
+    "Cases", [Difficulty Cases],
+    "Rate", [Difficulty Rate],
+    "Risk Index", [Risk Index],
+    "Excess Cases", [Excess Cases]
+)
+ORDER BY Dim_RiskAndHistory[PreviousRefusalSort]
+// EXPECT  No previous applications    16,454      980    5.96%
+//         Never refused              190,763   13,493    7.07%
+//         Some refusals               78,129    7,212    9.23%
+//         Mostly refused              22,165    3,140   14.17%   Risk Index about 1.76   Excess Cases about 1,351
+
+// TEST 5 - installment lateness (the 8 applicants with no recorded payments are in 'No installment history')
+EVALUATE
+SUMMARIZECOLUMNS (
+    Dim_RiskAndHistory[InstallmentLateSort],
+    Dim_RiskAndHistory[InstallmentLateGroup],
+    "Applications", [Applications],
+    "Cases", [Difficulty Cases],
+    "Rate", [Difficulty Rate]
+)
+ORDER BY Dim_RiskAndHistory[InstallmentLateSort]
+// EXPECT  No installment history                 15,876      950    5.98%
+//         Never late                            136,636    9,292    6.80%
+//         Late in up to 10% of installments      75,587    5,955    7.88%
+//         Late in 10-30%                         55,647    5,551    9.98%
+//         Late in over 30%                       23,765    3,077   12.95%
+
+// TEST 6 - bureau overdue
+EVALUATE
+SUMMARIZECOLUMNS (
+    Dim_RiskAndHistory[BureauOverdueSort],
+    Dim_RiskAndHistory[BureauOverdueGroup],
+    "Applications", [Applications],
+    "Cases", [Difficulty Cases],
+    "Rate", [Difficulty Rate]
+)
+ORDER BY Dim_RiskAndHistory[BureauOverdueSort]
+// EXPECT  No bureau record      44,020    4,457   10.12%
+//         No overdue credit    260,094   19,828    7.62%
+//         Has overdue credit     3,397      540   15.90%
