@@ -1,0 +1,60 @@
+﻿OrganizationKey,OrganizationType,OrganizationSector
+1,Advertising,"Telecom, Media & Culture"
+2,Agriculture,Agriculture
+3,Bank,Finance & Legal
+4,Business Entity Type 1,Business Entity
+5,Business Entity Type 2,Business Entity
+6,Business Entity Type 3,Business Entity
+7,Cleaning,Utilities & Services
+8,Construction,Construction & Real Estate
+9,Culture,"Telecom, Media & Culture"
+10,Electricity,Utilities & Services
+11,Emergency,Public Administration & Security
+12,Government,Public Administration & Security
+13,Hotel,Hospitality
+14,Housing,Construction & Real Estate
+15,Industry: type 1,Industry
+16,Industry: type 10,Industry
+17,Industry: type 11,Industry
+18,Industry: type 12,Industry
+19,Industry: type 13,Industry
+20,Industry: type 2,Industry
+21,Industry: type 3,Industry
+22,Industry: type 4,Industry
+23,Industry: type 5,Industry
+24,Industry: type 6,Industry
+25,Industry: type 7,Industry
+26,Industry: type 8,Industry
+27,Industry: type 9,Industry
+28,Insurance,Finance & Legal
+29,Kindergarten,Health & Education
+30,Legal Services,Finance & Legal
+31,Medicine,Health & Education
+32,Military,Public Administration & Security
+33,Mobile,"Telecom, Media & Culture"
+34,Not applicable,Not applicable
+35,Other,Other
+36,Police,Public Administration & Security
+37,Postal,Utilities & Services
+38,Realtor,Construction & Real Estate
+39,Religion,Other
+40,Restaurant,Hospitality
+41,School,Health & Education
+42,Security,Utilities & Services
+43,Security Ministries,Public Administration & Security
+44,Self-employed,Self-employed
+45,Services,Utilities & Services
+46,Telecom,"Telecom, Media & Culture"
+47,Trade: type 1,Trade
+48,Trade: type 2,Trade
+49,Trade: type 3,Trade
+50,Trade: type 4,Trade
+51,Trade: type 5,Trade
+52,Trade: type 6,Trade
+53,Trade: type 7,Trade
+54,Transport: type 1,Transport
+55,Transport: type 2,Transport
+56,Transport: type 3,Transport
+57,Transport: type 4,Transport
+-1,Unassigned,Unassigned
+58,University,Health & Education

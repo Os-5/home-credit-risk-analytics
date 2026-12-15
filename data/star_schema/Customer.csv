@@ -1,0 +1,735 @@
+﻿CustomerKey,Gender,AgeGroup,AgeGroupSort,FamilyStatus,ChildrenBand,ChildrenBandSort,EducationLevel,EducationSort
+-1,Unassigned,Unassigned,99,Unassigned,Unassigned,99,Unassigned,99
+1,Female,20-24,1,Civil marriage,0,0,Higher education,4
+2,Female,20-24,1,Civil marriage,0,0,Incomplete higher,3
+3,Female,20-24,1,Civil marriage,0,0,Lower secondary,1
+4,Female,20-24,1,Civil marriage,0,0,Secondary / secondary special,2
+5,Female,20-24,1,Civil marriage,1,1,Higher education,4
+6,Female,20-24,1,Civil marriage,1,1,Incomplete higher,3
+7,Female,20-24,1,Civil marriage,1,1,Secondary / secondary special,2
+8,Female,20-24,1,Civil marriage,2,2,Secondary / secondary special,2
+9,Female,20-24,1,Civil marriage,3+,3,Higher education,4
+10,Female,20-24,1,Civil marriage,3+,3,Secondary / secondary special,2
+11,Female,20-24,1,Married,0,0,Higher education,4
+12,Female,20-24,1,Married,0,0,Incomplete higher,3
+13,Female,20-24,1,Married,0,0,Lower secondary,1
+14,Female,20-24,1,Married,0,0,Secondary / secondary special,2
+15,Female,20-24,1,Married,1,1,Academic degree,5
+16,Female,20-24,1,Married,1,1,Higher education,4
+17,Female,20-24,1,Married,1,1,Incomplete higher,3
+18,Female,20-24,1,Married,1,1,Lower secondary,1
+19,Female,20-24,1,Married,1,1,Secondary / secondary special,2
+20,Female,20-24,1,Married,2,2,Higher education,4
+21,Female,20-24,1,Married,2,2,Incomplete higher,3
+22,Female,20-24,1,Married,2,2,Secondary / secondary special,2
+23,Female,20-24,1,Married,3+,3,Lower secondary,1
+24,Female,20-24,1,Married,3+,3,Secondary / secondary special,2
+25,Female,20-24,1,Separated,0,0,Higher education,4
+26,Female,20-24,1,Separated,0,0,Incomplete higher,3
+27,Female,20-24,1,Separated,0,0,Lower secondary,1
+28,Female,20-24,1,Separated,0,0,Secondary / secondary special,2
+29,Female,20-24,1,Separated,1,1,Higher education,4
+30,Female,20-24,1,Separated,1,1,Incomplete higher,3
+31,Female,20-24,1,Separated,1,1,Lower secondary,1
+32,Female,20-24,1,Separated,1,1,Secondary / secondary special,2
+33,Female,20-24,1,Separated,2,2,Secondary / secondary special,2
+34,Female,20-24,1,Separated,3+,3,Secondary / secondary special,2
+35,Female,20-24,1,Single / not married,0,0,Higher education,4
+36,Female,20-24,1,Single / not married,0,0,Incomplete higher,3
+37,Female,20-24,1,Single / not married,0,0,Lower secondary,1
+38,Female,20-24,1,Single / not married,0,0,Secondary / secondary special,2
+39,Female,20-24,1,Single / not married,1,1,Higher education,4
+40,Female,20-24,1,Single / not married,1,1,Incomplete higher,3
+41,Female,20-24,1,Single / not married,1,1,Secondary / secondary special,2
+42,Female,20-24,1,Single / not married,2,2,Higher education,4
+43,Female,20-24,1,Single / not married,2,2,Incomplete higher,3
+44,Female,20-24,1,Single / not married,2,2,Secondary / secondary special,2
+45,Female,20-24,1,Widow,0,0,Higher education,4
+46,Female,20-24,1,Widow,0,0,Secondary / secondary special,2
+47,Female,20-24,1,Widow,1,1,Higher education,4
+48,Female,20-24,1,Widow,1,1,Incomplete higher,3
+49,Female,20-24,1,Widow,1,1,Lower secondary,1
+50,Female,20-24,1,Widow,1,1,Secondary / secondary special,2
+51,Female,25-34,2,Civil marriage,0,0,Academic degree,5
+52,Female,25-34,2,Civil marriage,0,0,Higher education,4
+53,Female,25-34,2,Civil marriage,0,0,Incomplete higher,3
+54,Female,25-34,2,Civil marriage,0,0,Lower secondary,1
+55,Female,25-34,2,Civil marriage,0,0,Secondary / secondary special,2
+56,Female,25-34,2,Civil marriage,1,1,Academic degree,5
+57,Female,25-34,2,Civil marriage,1,1,Higher education,4
+58,Female,25-34,2,Civil marriage,1,1,Incomplete higher,3
+59,Female,25-34,2,Civil marriage,1,1,Lower secondary,1
+60,Female,25-34,2,Civil marriage,1,1,Secondary / secondary special,2
+61,Female,25-34,2,Civil marriage,2,2,Higher education,4
+62,Female,25-34,2,Civil marriage,2,2,Incomplete higher,3
+63,Female,25-34,2,Civil marriage,2,2,Lower secondary,1
+64,Female,25-34,2,Civil marriage,2,2,Secondary / secondary special,2
+65,Female,25-34,2,Civil marriage,3+,3,Higher education,4
+66,Female,25-34,2,Civil marriage,3+,3,Incomplete higher,3
+67,Female,25-34,2,Civil marriage,3+,3,Lower secondary,1
+68,Female,25-34,2,Civil marriage,3+,3,Secondary / secondary special,2
+69,Female,25-34,2,Married,0,0,Academic degree,5
+70,Female,25-34,2,Married,0,0,Higher education,4
+71,Female,25-34,2,Married,0,0,Incomplete higher,3
+72,Female,25-34,2,Married,0,0,Lower secondary,1
+73,Female,25-34,2,Married,0,0,Secondary / secondary special,2
+74,Female,25-34,2,Married,1,1,Academic degree,5
+75,Female,25-34,2,Married,1,1,Higher education,4
+76,Female,25-34,2,Married,1,1,Incomplete higher,3
+77,Female,25-34,2,Married,1,1,Lower secondary,1
+78,Female,25-34,2,Married,1,1,Secondary / secondary special,2
+79,Female,25-34,2,Married,2,2,Academic degree,5
+80,Female,25-34,2,Married,2,2,Higher education,4
+81,Female,25-34,2,Married,2,2,Incomplete higher,3
+82,Female,25-34,2,Married,2,2,Lower secondary,1
+83,Female,25-34,2,Married,2,2,Secondary / secondary special,2
+84,Female,25-34,2,Married,3+,3,Academic degree,5
+85,Female,25-34,2,Married,3+,3,Higher education,4
+86,Female,25-34,2,Married,3+,3,Incomplete higher,3
+87,Female,25-34,2,Married,3+,3,Lower secondary,1
+88,Female,25-34,2,Married,3+,3,Secondary / secondary special,2
+89,Female,25-34,2,Separated,0,0,Academic degree,5
+90,Female,25-34,2,Separated,0,0,Higher education,4
+91,Female,25-34,2,Separated,0,0,Incomplete higher,3
+92,Female,25-34,2,Separated,0,0,Lower secondary,1
+93,Female,25-34,2,Separated,0,0,Secondary / secondary special,2
+94,Female,25-34,2,Separated,1,1,Higher education,4
+95,Female,25-34,2,Separated,1,1,Incomplete higher,3
+96,Female,25-34,2,Separated,1,1,Lower secondary,1
+97,Female,25-34,2,Separated,1,1,Secondary / secondary special,2
+98,Female,25-34,2,Separated,2,2,Higher education,4
+99,Female,25-34,2,Separated,2,2,Incomplete higher,3
+100,Female,25-34,2,Separated,2,2,Lower secondary,1
+101,Female,25-34,2,Separated,2,2,Secondary / secondary special,2
+102,Female,25-34,2,Separated,3+,3,Higher education,4
+103,Female,25-34,2,Separated,3+,3,Lower secondary,1
+104,Female,25-34,2,Separated,3+,3,Secondary / secondary special,2
+105,Female,25-34,2,Single / not married,0,0,Academic degree,5
+106,Female,25-34,2,Single / not married,0,0,Higher education,4
+107,Female,25-34,2,Single / not married,0,0,Incomplete higher,3
+108,Female,25-34,2,Single / not married,0,0,Lower secondary,1
+109,Female,25-34,2,Single / not married,0,0,Secondary / secondary special,2
+110,Female,25-34,2,Single / not married,1,1,Academic degree,5
+111,Female,25-34,2,Single / not married,1,1,Higher education,4
+112,Female,25-34,2,Single / not married,1,1,Incomplete higher,3
+113,Female,25-34,2,Single / not married,1,1,Lower secondary,1
+114,Female,25-34,2,Single / not married,1,1,Secondary / secondary special,2
+115,Female,25-34,2,Single / not married,2,2,Higher education,4
+116,Female,25-34,2,Single / not married,2,2,Incomplete higher,3
+117,Female,25-34,2,Single / not married,2,2,Lower secondary,1
+118,Female,25-34,2,Single / not married,2,2,Secondary / secondary special,2
+119,Female,25-34,2,Single / not married,3+,3,Higher education,4
+120,Female,25-34,2,Single / not married,3+,3,Incomplete higher,3
+121,Female,25-34,2,Single / not married,3+,3,Secondary / secondary special,2
+122,Female,25-34,2,Widow,0,0,Higher education,4
+123,Female,25-34,2,Widow,0,0,Incomplete higher,3
+124,Female,25-34,2,Widow,0,0,Secondary / secondary special,2
+125,Female,25-34,2,Widow,1,1,Higher education,4
+126,Female,25-34,2,Widow,1,1,Incomplete higher,3
+127,Female,25-34,2,Widow,1,1,Lower secondary,1
+128,Female,25-34,2,Widow,1,1,Secondary / secondary special,2
+129,Female,25-34,2,Widow,2,2,Higher education,4
+130,Female,25-34,2,Widow,2,2,Incomplete higher,3
+131,Female,25-34,2,Widow,2,2,Secondary / secondary special,2
+132,Female,25-34,2,Widow,3+,3,Higher education,4
+133,Female,25-34,2,Widow,3+,3,Secondary / secondary special,2
+134,Female,35-44,3,Civil marriage,0,0,Academic degree,5
+135,Female,35-44,3,Civil marriage,0,0,Higher education,4
+136,Female,35-44,3,Civil marriage,0,0,Incomplete higher,3
+137,Female,35-44,3,Civil marriage,0,0,Lower secondary,1
+138,Female,35-44,3,Civil marriage,0,0,Secondary / secondary special,2
+139,Female,35-44,3,Civil marriage,1,1,Higher education,4
+140,Female,35-44,3,Civil marriage,1,1,Incomplete higher,3
+141,Female,35-44,3,Civil marriage,1,1,Lower secondary,1
+142,Female,35-44,3,Civil marriage,1,1,Secondary / secondary special,2
+143,Female,35-44,3,Civil marriage,2,2,Higher education,4
+144,Female,35-44,3,Civil marriage,2,2,Incomplete higher,3
+145,Female,35-44,3,Civil marriage,2,2,Lower secondary,1
+146,Female,35-44,3,Civil marriage,2,2,Secondary / secondary special,2
+147,Female,35-44,3,Civil marriage,3+,3,Higher education,4
+148,Female,35-44,3,Civil marriage,3+,3,Incomplete higher,3
+149,Female,35-44,3,Civil marriage,3+,3,Lower secondary,1
+150,Female,35-44,3,Civil marriage,3+,3,Secondary / secondary special,2
+151,Female,35-44,3,Married,0,0,Academic degree,5
+152,Female,35-44,3,Married,0,0,Higher education,4
+153,Female,35-44,3,Married,0,0,Incomplete higher,3
+154,Female,35-44,3,Married,0,0,Lower secondary,1
+155,Female,35-44,3,Married,0,0,Secondary / secondary special,2
+156,Female,35-44,3,Married,1,1,Academic degree,5
+157,Female,35-44,3,Married,1,1,Higher education,4
+158,Female,35-44,3,Married,1,1,Incomplete higher,3
+159,Female,35-44,3,Married,1,1,Lower secondary,1
+160,Female,35-44,3,Married,1,1,Secondary / secondary special,2
+161,Female,35-44,3,Married,2,2,Academic degree,5
+162,Female,35-44,3,Married,2,2,Higher education,4
+163,Female,35-44,3,Married,2,2,Incomplete higher,3
+164,Female,35-44,3,Married,2,2,Lower secondary,1
+165,Female,35-44,3,Married,2,2,Secondary / secondary special,2
+166,Female,35-44,3,Married,3+,3,Academic degree,5
+167,Female,35-44,3,Married,3+,3,Higher education,4
+168,Female,35-44,3,Married,3+,3,Incomplete higher,3
+169,Female,35-44,3,Married,3+,3,Lower secondary,1
+170,Female,35-44,3,Married,3+,3,Secondary / secondary special,2
+171,Female,35-44,3,Separated,0,0,Higher education,4
+172,Female,35-44,3,Separated,0,0,Incomplete higher,3
+173,Female,35-44,3,Separated,0,0,Lower secondary,1
+174,Female,35-44,3,Separated,0,0,Secondary / secondary special,2
+175,Female,35-44,3,Separated,1,1,Academic degree,5
+176,Female,35-44,3,Separated,1,1,Higher education,4
+177,Female,35-44,3,Separated,1,1,Incomplete higher,3
+178,Female,35-44,3,Separated,1,1,Lower secondary,1
+179,Female,35-44,3,Separated,1,1,Secondary / secondary special,2
+180,Female,35-44,3,Separated,2,2,Higher education,4
+181,Female,35-44,3,Separated,2,2,Incomplete higher,3
+182,Female,35-44,3,Separated,2,2,Lower secondary,1
+183,Female,35-44,3,Separated,2,2,Secondary / secondary special,2
+184,Female,35-44,3,Separated,3+,3,Higher education,4
+185,Female,35-44,3,Separated,3+,3,Incomplete higher,3
+186,Female,35-44,3,Separated,3+,3,Secondary / secondary special,2
+187,Female,35-44,3,Single / not married,0,0,Academic degree,5
+188,Female,35-44,3,Single / not married,0,0,Higher education,4
+189,Female,35-44,3,Single / not married,0,0,Incomplete higher,3
+190,Female,35-44,3,Single / not married,0,0,Lower secondary,1
+191,Female,35-44,3,Single / not married,0,0,Secondary / secondary special,2
+192,Female,35-44,3,Single / not married,1,1,Higher education,4
+193,Female,35-44,3,Single / not married,1,1,Incomplete higher,3
+194,Female,35-44,3,Single / not married,1,1,Lower secondary,1
+195,Female,35-44,3,Single / not married,1,1,Secondary / secondary special,2
+196,Female,35-44,3,Single / not married,2,2,Academic degree,5
+197,Female,35-44,3,Single / not married,2,2,Higher education,4
+198,Female,35-44,3,Single / not married,2,2,Incomplete higher,3
+199,Female,35-44,3,Single / not married,2,2,Lower secondary,1
+200,Female,35-44,3,Single / not married,2,2,Secondary / secondary special,2
+201,Female,35-44,3,Single / not married,3+,3,Higher education,4
+202,Female,35-44,3,Single / not married,3+,3,Incomplete higher,3
+203,Female,35-44,3,Single / not married,3+,3,Lower secondary,1
+204,Female,35-44,3,Single / not married,3+,3,Secondary / secondary special,2
+205,Female,35-44,3,Unknown,0,0,Higher education,4
+206,Female,35-44,3,Widow,0,0,Higher education,4
+207,Female,35-44,3,Widow,0,0,Incomplete higher,3
+208,Female,35-44,3,Widow,0,0,Lower secondary,1
+209,Female,35-44,3,Widow,0,0,Secondary / secondary special,2
+210,Female,35-44,3,Widow,1,1,Higher education,4
+211,Female,35-44,3,Widow,1,1,Incomplete higher,3
+212,Female,35-44,3,Widow,1,1,Lower secondary,1
+213,Female,35-44,3,Widow,1,1,Secondary / secondary special,2
+214,Female,35-44,3,Widow,2,2,Higher education,4
+215,Female,35-44,3,Widow,2,2,Incomplete higher,3
+216,Female,35-44,3,Widow,2,2,Lower secondary,1
+217,Female,35-44,3,Widow,2,2,Secondary / secondary special,2
+218,Female,35-44,3,Widow,3+,3,Higher education,4
+219,Female,35-44,3,Widow,3+,3,Incomplete higher,3
+220,Female,35-44,3,Widow,3+,3,Secondary / secondary special,2
+221,Female,45-54,4,Civil marriage,0,0,Higher education,4
+222,Female,45-54,4,Civil marriage,0,0,Incomplete higher,3
+223,Female,45-54,4,Civil marriage,0,0,Lower secondary,1
+224,Female,45-54,4,Civil marriage,0,0,Secondary / secondary special,2
+225,Female,45-54,4,Civil marriage,1,1,Academic degree,5
+226,Female,45-54,4,Civil marriage,1,1,Higher education,4
+227,Female,45-54,4,Civil marriage,1,1,Incomplete higher,3
+228,Female,45-54,4,Civil marriage,1,1,Lower secondary,1
+229,Female,45-54,4,Civil marriage,1,1,Secondary / secondary special,2
+230,Female,45-54,4,Civil marriage,2,2,Higher education,4
+231,Female,45-54,4,Civil marriage,2,2,Incomplete higher,3
+232,Female,45-54,4,Civil marriage,2,2,Lower secondary,1
+233,Female,45-54,4,Civil marriage,2,2,Secondary / secondary special,2
+234,Female,45-54,4,Civil marriage,3+,3,Higher education,4
+235,Female,45-54,4,Civil marriage,3+,3,Secondary / secondary special,2
+236,Female,45-54,4,Married,0,0,Academic degree,5
+237,Female,45-54,4,Married,0,0,Higher education,4
+238,Female,45-54,4,Married,0,0,Incomplete higher,3
+239,Female,45-54,4,Married,0,0,Lower secondary,1
+240,Female,45-54,4,Married,0,0,Secondary / secondary special,2
+241,Female,45-54,4,Married,1,1,Academic degree,5
+242,Female,45-54,4,Married,1,1,Higher education,4
+243,Female,45-54,4,Married,1,1,Incomplete higher,3
+244,Female,45-54,4,Married,1,1,Lower secondary,1
+245,Female,45-54,4,Married,1,1,Secondary / secondary special,2
+246,Female,45-54,4,Married,2,2,Academic degree,5
+247,Female,45-54,4,Married,2,2,Higher education,4
+248,Female,45-54,4,Married,2,2,Incomplete higher,3
+249,Female,45-54,4,Married,2,2,Lower secondary,1
+250,Female,45-54,4,Married,2,2,Secondary / secondary special,2
+251,Female,45-54,4,Married,3+,3,Higher education,4
+252,Female,45-54,4,Married,3+,3,Incomplete higher,3
+253,Female,45-54,4,Married,3+,3,Secondary / secondary special,2
+254,Female,45-54,4,Separated,0,0,Academic degree,5
+255,Female,45-54,4,Separated,0,0,Higher education,4
+256,Female,45-54,4,Separated,0,0,Incomplete higher,3
+257,Female,45-54,4,Separated,0,0,Lower secondary,1
+258,Female,45-54,4,Separated,0,0,Secondary / secondary special,2
+259,Female,45-54,4,Separated,1,1,Higher education,4
+260,Female,45-54,4,Separated,1,1,Incomplete higher,3
+261,Female,45-54,4,Separated,1,1,Lower secondary,1
+262,Female,45-54,4,Separated,1,1,Secondary / secondary special,2
+263,Female,45-54,4,Separated,2,2,Higher education,4
+264,Female,45-54,4,Separated,2,2,Incomplete higher,3
+265,Female,45-54,4,Separated,2,2,Secondary / secondary special,2
+266,Female,45-54,4,Separated,3+,3,Higher education,4
+267,Female,45-54,4,Separated,3+,3,Incomplete higher,3
+268,Female,45-54,4,Separated,3+,3,Secondary / secondary special,2
+269,Female,45-54,4,Single / not married,0,0,Academic degree,5
+270,Female,45-54,4,Single / not married,0,0,Higher education,4
+271,Female,45-54,4,Single / not married,0,0,Incomplete higher,3
+272,Female,45-54,4,Single / not married,0,0,Lower secondary,1
+273,Female,45-54,4,Single / not married,0,0,Secondary / secondary special,2
+274,Female,45-54,4,Single / not married,1,1,Higher education,4
+275,Female,45-54,4,Single / not married,1,1,Incomplete higher,3
+276,Female,45-54,4,Single / not married,1,1,Lower secondary,1
+277,Female,45-54,4,Single / not married,1,1,Secondary / secondary special,2
+278,Female,45-54,4,Single / not married,2,2,Higher education,4
+279,Female,45-54,4,Single / not married,2,2,Secondary / secondary special,2
+280,Female,45-54,4,Single / not married,3+,3,Higher education,4
+281,Female,45-54,4,Single / not married,3+,3,Secondary / secondary special,2
+282,Female,45-54,4,Widow,0,0,Academic degree,5
+283,Female,45-54,4,Widow,0,0,Higher education,4
+284,Female,45-54,4,Widow,0,0,Incomplete higher,3
+285,Female,45-54,4,Widow,0,0,Lower secondary,1
+286,Female,45-54,4,Widow,0,0,Secondary / secondary special,2
+287,Female,45-54,4,Widow,1,1,Higher education,4
+288,Female,45-54,4,Widow,1,1,Incomplete higher,3
+289,Female,45-54,4,Widow,1,1,Lower secondary,1
+290,Female,45-54,4,Widow,1,1,Secondary / secondary special,2
+291,Female,45-54,4,Widow,2,2,Higher education,4
+292,Female,45-54,4,Widow,2,2,Lower secondary,1
+293,Female,45-54,4,Widow,2,2,Secondary / secondary special,2
+294,Female,45-54,4,Widow,3+,3,Secondary / secondary special,2
+295,Female,55-64,5,Civil marriage,0,0,Academic degree,5
+296,Female,55-64,5,Civil marriage,0,0,Higher education,4
+297,Female,55-64,5,Civil marriage,0,0,Incomplete higher,3
+298,Female,55-64,5,Civil marriage,0,0,Lower secondary,1
+299,Female,55-64,5,Civil marriage,0,0,Secondary / secondary special,2
+300,Female,55-64,5,Civil marriage,1,1,Higher education,4
+301,Female,55-64,5,Civil marriage,1,1,Lower secondary,1
+302,Female,55-64,5,Civil marriage,1,1,Secondary / secondary special,2
+303,Female,55-64,5,Civil marriage,2,2,Higher education,4
+304,Female,55-64,5,Civil marriage,2,2,Secondary / secondary special,2
+305,Female,55-64,5,Civil marriage,3+,3,Higher education,4
+306,Female,55-64,5,Civil marriage,3+,3,Secondary / secondary special,2
+307,Female,55-64,5,Married,0,0,Academic degree,5
+308,Female,55-64,5,Married,0,0,Higher education,4
+309,Female,55-64,5,Married,0,0,Incomplete higher,3
+310,Female,55-64,5,Married,0,0,Lower secondary,1
+311,Female,55-64,5,Married,0,0,Secondary / secondary special,2
+312,Female,55-64,5,Married,1,1,Higher education,4
+313,Female,55-64,5,Married,1,1,Incomplete higher,3
+314,Female,55-64,5,Married,1,1,Lower secondary,1
+315,Female,55-64,5,Married,1,1,Secondary / secondary special,2
+316,Female,55-64,5,Married,2,2,Higher education,4
+317,Female,55-64,5,Married,2,2,Lower secondary,1
+318,Female,55-64,5,Married,2,2,Secondary / secondary special,2
+319,Female,55-64,5,Married,3+,3,Higher education,4
+320,Female,55-64,5,Married,3+,3,Secondary / secondary special,2
+321,Female,55-64,5,Separated,0,0,Academic degree,5
+322,Female,55-64,5,Separated,0,0,Higher education,4
+323,Female,55-64,5,Separated,0,0,Incomplete higher,3
+324,Female,55-64,5,Separated,0,0,Lower secondary,1
+325,Female,55-64,5,Separated,0,0,Secondary / secondary special,2
+326,Female,55-64,5,Separated,1,1,Higher education,4
+327,Female,55-64,5,Separated,1,1,Secondary / secondary special,2
+328,Female,55-64,5,Separated,2,2,Higher education,4
+329,Female,55-64,5,Separated,2,2,Secondary / secondary special,2
+330,Female,55-64,5,Separated,3+,3,Higher education,4
+331,Female,55-64,5,Separated,3+,3,Secondary / secondary special,2
+332,Female,55-64,5,Single / not married,0,0,Higher education,4
+333,Female,55-64,5,Single / not married,0,0,Incomplete higher,3
+334,Female,55-64,5,Single / not married,0,0,Lower secondary,1
+335,Female,55-64,5,Single / not married,0,0,Secondary / secondary special,2
+336,Female,55-64,5,Single / not married,1,1,Higher education,4
+337,Female,55-64,5,Single / not married,1,1,Incomplete higher,3
+338,Female,55-64,5,Single / not married,1,1,Secondary / secondary special,2
+339,Female,55-64,5,Single / not married,2,2,Higher education,4
+340,Female,55-64,5,Single / not married,2,2,Secondary / secondary special,2
+341,Female,55-64,5,Single / not married,3+,3,Higher education,4
+342,Female,55-64,5,Single / not married,3+,3,Secondary / secondary special,2
+343,Female,55-64,5,Widow,0,0,Academic degree,5
+344,Female,55-64,5,Widow,0,0,Higher education,4
+345,Female,55-64,5,Widow,0,0,Incomplete higher,3
+346,Female,55-64,5,Widow,0,0,Lower secondary,1
+347,Female,55-64,5,Widow,0,0,Secondary / secondary special,2
+348,Female,55-64,5,Widow,1,1,Higher education,4
+349,Female,55-64,5,Widow,1,1,Incomplete higher,3
+350,Female,55-64,5,Widow,1,1,Lower secondary,1
+351,Female,55-64,5,Widow,1,1,Secondary / secondary special,2
+352,Female,55-64,5,Widow,2,2,Higher education,4
+353,Female,55-64,5,Widow,2,2,Lower secondary,1
+354,Female,55-64,5,Widow,2,2,Secondary / secondary special,2
+355,Female,55-64,5,Widow,3+,3,Higher education,4
+356,Female,55-64,5,Widow,3+,3,Secondary / secondary special,2
+357,Female,65+,6,Civil marriage,0,0,Higher education,4
+358,Female,65+,6,Civil marriage,0,0,Incomplete higher,3
+359,Female,65+,6,Civil marriage,0,0,Lower secondary,1
+360,Female,65+,6,Civil marriage,0,0,Secondary / secondary special,2
+361,Female,65+,6,Married,0,0,Higher education,4
+362,Female,65+,6,Married,0,0,Incomplete higher,3
+363,Female,65+,6,Married,0,0,Lower secondary,1
+364,Female,65+,6,Married,0,0,Secondary / secondary special,2
+365,Female,65+,6,Married,1,1,Incomplete higher,3
+366,Female,65+,6,Married,1,1,Secondary / secondary special,2
+367,Female,65+,6,Married,2,2,Higher education,4
+368,Female,65+,6,Married,2,2,Secondary / secondary special,2
+369,Female,65+,6,Separated,0,0,Higher education,4
+370,Female,65+,6,Separated,0,0,Incomplete higher,3
+371,Female,65+,6,Separated,0,0,Lower secondary,1
+372,Female,65+,6,Separated,0,0,Secondary / secondary special,2
+373,Female,65+,6,Separated,1,1,Secondary / secondary special,2
+374,Female,65+,6,Separated,2,2,Secondary / secondary special,2
+375,Female,65+,6,Single / not married,0,0,Higher education,4
+376,Female,65+,6,Single / not married,0,0,Incomplete higher,3
+377,Female,65+,6,Single / not married,0,0,Lower secondary,1
+378,Female,65+,6,Single / not married,0,0,Secondary / secondary special,2
+379,Female,65+,6,Single / not married,1,1,Higher education,4
+380,Female,65+,6,Single / not married,1,1,Secondary / secondary special,2
+381,Female,65+,6,Widow,0,0,Academic degree,5
+382,Female,65+,6,Widow,0,0,Higher education,4
+383,Female,65+,6,Widow,0,0,Incomplete higher,3
+384,Female,65+,6,Widow,0,0,Lower secondary,1
+385,Female,65+,6,Widow,0,0,Secondary / secondary special,2
+386,Female,65+,6,Widow,1,1,Higher education,4
+387,Female,65+,6,Widow,1,1,Lower secondary,1
+388,Female,65+,6,Widow,1,1,Secondary / secondary special,2
+389,Female,65+,6,Widow,2,2,Secondary / secondary special,2
+390,Female,65+,6,Widow,3+,3,Secondary / secondary special,2
+391,Male,20-24,1,Civil marriage,0,0,Higher education,4
+392,Male,20-24,1,Civil marriage,0,0,Incomplete higher,3
+393,Male,20-24,1,Civil marriage,0,0,Lower secondary,1
+394,Male,20-24,1,Civil marriage,0,0,Secondary / secondary special,2
+395,Male,20-24,1,Civil marriage,1,1,Higher education,4
+396,Male,20-24,1,Civil marriage,1,1,Incomplete higher,3
+397,Male,20-24,1,Civil marriage,1,1,Lower secondary,1
+398,Male,20-24,1,Civil marriage,1,1,Secondary / secondary special,2
+399,Male,20-24,1,Civil marriage,2,2,Secondary / secondary special,2
+400,Male,20-24,1,Civil marriage,3+,3,Secondary / secondary special,2
+401,Male,20-24,1,Married,0,0,Higher education,4
+402,Male,20-24,1,Married,0,0,Incomplete higher,3
+403,Male,20-24,1,Married,0,0,Lower secondary,1
+404,Male,20-24,1,Married,0,0,Secondary / secondary special,2
+405,Male,20-24,1,Married,1,1,Higher education,4
+406,Male,20-24,1,Married,1,1,Incomplete higher,3
+407,Male,20-24,1,Married,1,1,Lower secondary,1
+408,Male,20-24,1,Married,1,1,Secondary / secondary special,2
+409,Male,20-24,1,Married,2,2,Higher education,4
+410,Male,20-24,1,Married,2,2,Incomplete higher,3
+411,Male,20-24,1,Married,2,2,Secondary / secondary special,2
+412,Male,20-24,1,Married,3+,3,Secondary / secondary special,2
+413,Male,20-24,1,Separated,0,0,Higher education,4
+414,Male,20-24,1,Separated,0,0,Incomplete higher,3
+415,Male,20-24,1,Separated,0,0,Secondary / secondary special,2
+416,Male,20-24,1,Separated,1,1,Higher education,4
+417,Male,20-24,1,Separated,1,1,Secondary / secondary special,2
+418,Male,20-24,1,Single / not married,0,0,Academic degree,5
+419,Male,20-24,1,Single / not married,0,0,Higher education,4
+420,Male,20-24,1,Single / not married,0,0,Incomplete higher,3
+421,Male,20-24,1,Single / not married,0,0,Lower secondary,1
+422,Male,20-24,1,Single / not married,0,0,Secondary / secondary special,2
+423,Male,20-24,1,Single / not married,1,1,Higher education,4
+424,Male,20-24,1,Single / not married,1,1,Incomplete higher,3
+425,Male,20-24,1,Single / not married,1,1,Lower secondary,1
+426,Male,20-24,1,Single / not married,1,1,Secondary / secondary special,2
+427,Male,20-24,1,Single / not married,2,2,Secondary / secondary special,2
+428,Male,25-34,2,Civil marriage,0,0,Academic degree,5
+429,Male,25-34,2,Civil marriage,0,0,Higher education,4
+430,Male,25-34,2,Civil marriage,0,0,Incomplete higher,3
+431,Male,25-34,2,Civil marriage,0,0,Lower secondary,1
+432,Male,25-34,2,Civil marriage,0,0,Secondary / secondary special,2
+433,Male,25-34,2,Civil marriage,1,1,Higher education,4
+434,Male,25-34,2,Civil marriage,1,1,Incomplete higher,3
+435,Male,25-34,2,Civil marriage,1,1,Lower secondary,1
+436,Male,25-34,2,Civil marriage,1,1,Secondary / secondary special,2
+437,Male,25-34,2,Civil marriage,2,2,Higher education,4
+438,Male,25-34,2,Civil marriage,2,2,Incomplete higher,3
+439,Male,25-34,2,Civil marriage,2,2,Lower secondary,1
+440,Male,25-34,2,Civil marriage,2,2,Secondary / secondary special,2
+441,Male,25-34,2,Civil marriage,3+,3,Lower secondary,1
+442,Male,25-34,2,Civil marriage,3+,3,Secondary / secondary special,2
+443,Male,25-34,2,Married,0,0,Academic degree,5
+444,Male,25-34,2,Married,0,0,Higher education,4
+445,Male,25-34,2,Married,0,0,Incomplete higher,3
+446,Male,25-34,2,Married,0,0,Lower secondary,1
+447,Male,25-34,2,Married,0,0,Secondary / secondary special,2
+448,Male,25-34,2,Married,1,1,Academic degree,5
+449,Male,25-34,2,Married,1,1,Higher education,4
+450,Male,25-34,2,Married,1,1,Incomplete higher,3
+451,Male,25-34,2,Married,1,1,Lower secondary,1
+452,Male,25-34,2,Married,1,1,Secondary / secondary special,2
+453,Male,25-34,2,Married,2,2,Academic degree,5
+454,Male,25-34,2,Married,2,2,Higher education,4
+455,Male,25-34,2,Married,2,2,Incomplete higher,3
+456,Male,25-34,2,Married,2,2,Lower secondary,1
+457,Male,25-34,2,Married,2,2,Secondary / secondary special,2
+458,Male,25-34,2,Married,3+,3,Higher education,4
+459,Male,25-34,2,Married,3+,3,Incomplete higher,3
+460,Male,25-34,2,Married,3+,3,Lower secondary,1
+461,Male,25-34,2,Married,3+,3,Secondary / secondary special,2
+462,Male,25-34,2,Separated,0,0,Higher education,4
+463,Male,25-34,2,Separated,0,0,Incomplete higher,3
+464,Male,25-34,2,Separated,0,0,Lower secondary,1
+465,Male,25-34,2,Separated,0,0,Secondary / secondary special,2
+466,Male,25-34,2,Separated,1,1,Academic degree,5
+467,Male,25-34,2,Separated,1,1,Higher education,4
+468,Male,25-34,2,Separated,1,1,Incomplete higher,3
+469,Male,25-34,2,Separated,1,1,Lower secondary,1
+470,Male,25-34,2,Separated,1,1,Secondary / secondary special,2
+471,Male,25-34,2,Separated,2,2,Higher education,4
+472,Male,25-34,2,Separated,2,2,Incomplete higher,3
+473,Male,25-34,2,Separated,2,2,Lower secondary,1
+474,Male,25-34,2,Separated,2,2,Secondary / secondary special,2
+475,Male,25-34,2,Separated,3+,3,Secondary / secondary special,2
+476,Male,25-34,2,Single / not married,0,0,Academic degree,5
+477,Male,25-34,2,Single / not married,0,0,Higher education,4
+478,Male,25-34,2,Single / not married,0,0,Incomplete higher,3
+479,Male,25-34,2,Single / not married,0,0,Lower secondary,1
+480,Male,25-34,2,Single / not married,0,0,Secondary / secondary special,2
+481,Male,25-34,2,Single / not married,1,1,Higher education,4
+482,Male,25-34,2,Single / not married,1,1,Incomplete higher,3
+483,Male,25-34,2,Single / not married,1,1,Lower secondary,1
+484,Male,25-34,2,Single / not married,1,1,Secondary / secondary special,2
+485,Male,25-34,2,Single / not married,2,2,Higher education,4
+486,Male,25-34,2,Single / not married,2,2,Incomplete higher,3
+487,Male,25-34,2,Single / not married,2,2,Lower secondary,1
+488,Male,25-34,2,Single / not married,2,2,Secondary / secondary special,2
+489,Male,25-34,2,Single / not married,3+,3,Higher education,4
+490,Male,25-34,2,Single / not married,3+,3,Incomplete higher,3
+491,Male,25-34,2,Single / not married,3+,3,Secondary / secondary special,2
+492,Male,25-34,2,Unknown,0,0,Lower secondary,1
+493,Male,25-34,2,Widow,0,0,Higher education,4
+494,Male,25-34,2,Widow,0,0,Secondary / secondary special,2
+495,Male,25-34,2,Widow,1,1,Higher education,4
+496,Male,25-34,2,Widow,1,1,Incomplete higher,3
+497,Male,25-34,2,Widow,1,1,Secondary / secondary special,2
+498,Male,25-34,2,Widow,2,2,Secondary / secondary special,2
+499,Male,35-44,3,Civil marriage,0,0,Higher education,4
+500,Male,35-44,3,Civil marriage,0,0,Incomplete higher,3
+501,Male,35-44,3,Civil marriage,0,0,Lower secondary,1
+502,Male,35-44,3,Civil marriage,0,0,Secondary / secondary special,2
+503,Male,35-44,3,Civil marriage,1,1,Higher education,4
+504,Male,35-44,3,Civil marriage,1,1,Incomplete higher,3
+505,Male,35-44,3,Civil marriage,1,1,Lower secondary,1
+506,Male,35-44,3,Civil marriage,1,1,Secondary / secondary special,2
+507,Male,35-44,3,Civil marriage,2,2,Higher education,4
+508,Male,35-44,3,Civil marriage,2,2,Incomplete higher,3
+509,Male,35-44,3,Civil marriage,2,2,Lower secondary,1
+510,Male,35-44,3,Civil marriage,2,2,Secondary / secondary special,2
+511,Male,35-44,3,Civil marriage,3+,3,Higher education,4
+512,Male,35-44,3,Civil marriage,3+,3,Lower secondary,1
+513,Male,35-44,3,Civil marriage,3+,3,Secondary / secondary special,2
+514,Male,35-44,3,Married,0,0,Academic degree,5
+515,Male,35-44,3,Married,0,0,Higher education,4
+516,Male,35-44,3,Married,0,0,Incomplete higher,3
+517,Male,35-44,3,Married,0,0,Lower secondary,1
+518,Male,35-44,3,Married,0,0,Secondary / secondary special,2
+519,Male,35-44,3,Married,1,1,Academic degree,5
+520,Male,35-44,3,Married,1,1,Higher education,4
+521,Male,35-44,3,Married,1,1,Incomplete higher,3
+522,Male,35-44,3,Married,1,1,Lower secondary,1
+523,Male,35-44,3,Married,1,1,Secondary / secondary special,2
+524,Male,35-44,3,Married,2,2,Academic degree,5
+525,Male,35-44,3,Married,2,2,Higher education,4
+526,Male,35-44,3,Married,2,2,Incomplete higher,3
+527,Male,35-44,3,Married,2,2,Lower secondary,1
+528,Male,35-44,3,Married,2,2,Secondary / secondary special,2
+529,Male,35-44,3,Married,3+,3,Academic degree,5
+530,Male,35-44,3,Married,3+,3,Higher education,4
+531,Male,35-44,3,Married,3+,3,Incomplete higher,3
+532,Male,35-44,3,Married,3+,3,Lower secondary,1
+533,Male,35-44,3,Married,3+,3,Secondary / secondary special,2
+534,Male,35-44,3,Separated,0,0,Academic degree,5
+535,Male,35-44,3,Separated,0,0,Higher education,4
+536,Male,35-44,3,Separated,0,0,Incomplete higher,3
+537,Male,35-44,3,Separated,0,0,Lower secondary,1
+538,Male,35-44,3,Separated,0,0,Secondary / secondary special,2
+539,Male,35-44,3,Separated,1,1,Academic degree,5
+540,Male,35-44,3,Separated,1,1,Higher education,4
+541,Male,35-44,3,Separated,1,1,Incomplete higher,3
+542,Male,35-44,3,Separated,1,1,Lower secondary,1
+543,Male,35-44,3,Separated,1,1,Secondary / secondary special,2
+544,Male,35-44,3,Separated,2,2,Academic degree,5
+545,Male,35-44,3,Separated,2,2,Higher education,4
+546,Male,35-44,3,Separated,2,2,Incomplete higher,3
+547,Male,35-44,3,Separated,2,2,Lower secondary,1
+548,Male,35-44,3,Separated,2,2,Secondary / secondary special,2
+549,Male,35-44,3,Separated,3+,3,Higher education,4
+550,Male,35-44,3,Separated,3+,3,Lower secondary,1
+551,Male,35-44,3,Separated,3+,3,Secondary / secondary special,2
+552,Male,35-44,3,Single / not married,0,0,Academic degree,5
+553,Male,35-44,3,Single / not married,0,0,Higher education,4
+554,Male,35-44,3,Single / not married,0,0,Incomplete higher,3
+555,Male,35-44,3,Single / not married,0,0,Lower secondary,1
+556,Male,35-44,3,Single / not married,0,0,Secondary / secondary special,2
+557,Male,35-44,3,Single / not married,1,1,Higher education,4
+558,Male,35-44,3,Single / not married,1,1,Incomplete higher,3
+559,Male,35-44,3,Single / not married,1,1,Lower secondary,1
+560,Male,35-44,3,Single / not married,1,1,Secondary / secondary special,2
+561,Male,35-44,3,Single / not married,2,2,Higher education,4
+562,Male,35-44,3,Single / not married,2,2,Incomplete higher,3
+563,Male,35-44,3,Single / not married,2,2,Lower secondary,1
+564,Male,35-44,3,Single / not married,2,2,Secondary / secondary special,2
+565,Male,35-44,3,Single / not married,3+,3,Higher education,4
+566,Male,35-44,3,Single / not married,3+,3,Incomplete higher,3
+567,Male,35-44,3,Single / not married,3+,3,Secondary / secondary special,2
+568,Male,35-44,3,Widow,0,0,Higher education,4
+569,Male,35-44,3,Widow,0,0,Incomplete higher,3
+570,Male,35-44,3,Widow,0,0,Secondary / secondary special,2
+571,Male,35-44,3,Widow,1,1,Higher education,4
+572,Male,35-44,3,Widow,1,1,Secondary / secondary special,2
+573,Male,35-44,3,Widow,2,2,Higher education,4
+574,Male,35-44,3,Widow,2,2,Secondary / secondary special,2
+575,Male,35-44,3,Widow,3+,3,Secondary / secondary special,2
+576,Male,45-54,4,Civil marriage,0,0,Academic degree,5
+577,Male,45-54,4,Civil marriage,0,0,Higher education,4
+578,Male,45-54,4,Civil marriage,0,0,Incomplete higher,3
+579,Male,45-54,4,Civil marriage,0,0,Lower secondary,1
+580,Male,45-54,4,Civil marriage,0,0,Secondary / secondary special,2
+581,Male,45-54,4,Civil marriage,1,1,Higher education,4
+582,Male,45-54,4,Civil marriage,1,1,Incomplete higher,3
+583,Male,45-54,4,Civil marriage,1,1,Lower secondary,1
+584,Male,45-54,4,Civil marriage,1,1,Secondary / secondary special,2
+585,Male,45-54,4,Civil marriage,2,2,Higher education,4
+586,Male,45-54,4,Civil marriage,2,2,Secondary / secondary special,2
+587,Male,45-54,4,Civil marriage,3+,3,Higher education,4
+588,Male,45-54,4,Civil marriage,3+,3,Incomplete higher,3
+589,Male,45-54,4,Civil marriage,3+,3,Secondary / secondary special,2
+590,Male,45-54,4,Married,0,0,Academic degree,5
+591,Male,45-54,4,Married,0,0,Higher education,4
+592,Male,45-54,4,Married,0,0,Incomplete higher,3
+593,Male,45-54,4,Married,0,0,Lower secondary,1
+594,Male,45-54,4,Married,0,0,Secondary / secondary special,2
+595,Male,45-54,4,Married,1,1,Academic degree,5
+596,Male,45-54,4,Married,1,1,Higher education,4
+597,Male,45-54,4,Married,1,1,Incomplete higher,3
+598,Male,45-54,4,Married,1,1,Lower secondary,1
+599,Male,45-54,4,Married,1,1,Secondary / secondary special,2
+600,Male,45-54,4,Married,2,2,Higher education,4
+601,Male,45-54,4,Married,2,2,Incomplete higher,3
+602,Male,45-54,4,Married,2,2,Lower secondary,1
+603,Male,45-54,4,Married,2,2,Secondary / secondary special,2
+604,Male,45-54,4,Married,3+,3,Higher education,4
+605,Male,45-54,4,Married,3+,3,Incomplete higher,3
+606,Male,45-54,4,Married,3+,3,Lower secondary,1
+607,Male,45-54,4,Married,3+,3,Secondary / secondary special,2
+608,Male,45-54,4,Separated,0,0,Academic degree,5
+609,Male,45-54,4,Separated,0,0,Higher education,4
+610,Male,45-54,4,Separated,0,0,Incomplete higher,3
+611,Male,45-54,4,Separated,0,0,Lower secondary,1
+612,Male,45-54,4,Separated,0,0,Secondary / secondary special,2
+613,Male,45-54,4,Separated,1,1,Academic degree,5
+614,Male,45-54,4,Separated,1,1,Higher education,4
+615,Male,45-54,4,Separated,1,1,Incomplete higher,3
+616,Male,45-54,4,Separated,1,1,Lower secondary,1
+617,Male,45-54,4,Separated,1,1,Secondary / secondary special,2
+618,Male,45-54,4,Separated,2,2,Higher education,4
+619,Male,45-54,4,Separated,2,2,Incomplete higher,3
+620,Male,45-54,4,Separated,2,2,Secondary / secondary special,2
+621,Male,45-54,4,Separated,3+,3,Higher education,4
+622,Male,45-54,4,Separated,3+,3,Incomplete higher,3
+623,Male,45-54,4,Separated,3+,3,Secondary / secondary special,2
+624,Male,45-54,4,Single / not married,0,0,Academic degree,5
+625,Male,45-54,4,Single / not married,0,0,Higher education,4
+626,Male,45-54,4,Single / not married,0,0,Incomplete higher,3
+627,Male,45-54,4,Single / not married,0,0,Lower secondary,1
+628,Male,45-54,4,Single / not married,0,0,Secondary / secondary special,2
+629,Male,45-54,4,Single / not married,1,1,Higher education,4
+630,Male,45-54,4,Single / not married,1,1,Incomplete higher,3
+631,Male,45-54,4,Single / not married,1,1,Lower secondary,1
+632,Male,45-54,4,Single / not married,1,1,Secondary / secondary special,2
+633,Male,45-54,4,Single / not married,2,2,Higher education,4
+634,Male,45-54,4,Single / not married,2,2,Lower secondary,1
+635,Male,45-54,4,Single / not married,2,2,Secondary / secondary special,2
+636,Male,45-54,4,Single / not married,3+,3,Higher education,4
+637,Male,45-54,4,Single / not married,3+,3,Secondary / secondary special,2
+638,Male,45-54,4,Widow,0,0,Academic degree,5
+639,Male,45-54,4,Widow,0,0,Higher education,4
+640,Male,45-54,4,Widow,0,0,Secondary / secondary special,2
+641,Male,45-54,4,Widow,1,1,Higher education,4
+642,Male,45-54,4,Widow,1,1,Incomplete higher,3
+643,Male,45-54,4,Widow,1,1,Lower secondary,1
+644,Male,45-54,4,Widow,1,1,Secondary / secondary special,2
+645,Male,45-54,4,Widow,2,2,Higher education,4
+646,Male,45-54,4,Widow,2,2,Secondary / secondary special,2
+647,Male,45-54,4,Widow,3+,3,Secondary / secondary special,2
+648,Male,55-64,5,Civil marriage,0,0,Higher education,4
+649,Male,55-64,5,Civil marriage,0,0,Incomplete higher,3
+650,Male,55-64,5,Civil marriage,0,0,Lower secondary,1
+651,Male,55-64,5,Civil marriage,0,0,Secondary / secondary special,2
+652,Male,55-64,5,Civil marriage,1,1,Higher education,4
+653,Male,55-64,5,Civil marriage,1,1,Secondary / secondary special,2
+654,Male,55-64,5,Civil marriage,2,2,Higher education,4
+655,Male,55-64,5,Civil marriage,2,2,Lower secondary,1
+656,Male,55-64,5,Civil marriage,3+,3,Secondary / secondary special,2
+657,Male,55-64,5,Married,0,0,Academic degree,5
+658,Male,55-64,5,Married,0,0,Higher education,4
+659,Male,55-64,5,Married,0,0,Incomplete higher,3
+660,Male,55-64,5,Married,0,0,Lower secondary,1
+661,Male,55-64,5,Married,0,0,Secondary / secondary special,2
+662,Male,55-64,5,Married,1,1,Academic degree,5
+663,Male,55-64,5,Married,1,1,Higher education,4
+664,Male,55-64,5,Married,1,1,Incomplete higher,3
+665,Male,55-64,5,Married,1,1,Lower secondary,1
+666,Male,55-64,5,Married,1,1,Secondary / secondary special,2
+667,Male,55-64,5,Married,2,2,Higher education,4
+668,Male,55-64,5,Married,2,2,Lower secondary,1
+669,Male,55-64,5,Married,2,2,Secondary / secondary special,2
+670,Male,55-64,5,Married,3+,3,Higher education,4
+671,Male,55-64,5,Married,3+,3,Secondary / secondary special,2
+672,Male,55-64,5,Separated,0,0,Academic degree,5
+673,Male,55-64,5,Separated,0,0,Higher education,4
+674,Male,55-64,5,Separated,0,0,Incomplete higher,3
+675,Male,55-64,5,Separated,0,0,Lower secondary,1
+676,Male,55-64,5,Separated,0,0,Secondary / secondary special,2
+677,Male,55-64,5,Separated,1,1,Higher education,4
+678,Male,55-64,5,Separated,1,1,Incomplete higher,3
+679,Male,55-64,5,Separated,1,1,Lower secondary,1
+680,Male,55-64,5,Separated,1,1,Secondary / secondary special,2
+681,Male,55-64,5,Separated,2,2,Higher education,4
+682,Male,55-64,5,Separated,2,2,Secondary / secondary special,2
+683,Male,55-64,5,Separated,3+,3,Secondary / secondary special,2
+684,Male,55-64,5,Single / not married,0,0,Higher education,4
+685,Male,55-64,5,Single / not married,0,0,Incomplete higher,3
+686,Male,55-64,5,Single / not married,0,0,Lower secondary,1
+687,Male,55-64,5,Single / not married,0,0,Secondary / secondary special,2
+688,Male,55-64,5,Single / not married,1,1,Higher education,4
+689,Male,55-64,5,Single / not married,1,1,Incomplete higher,3
+690,Male,55-64,5,Single / not married,1,1,Secondary / secondary special,2
+691,Male,55-64,5,Single / not married,2,2,Higher education,4
+692,Male,55-64,5,Single / not married,2,2,Secondary / secondary special,2
+693,Male,55-64,5,Widow,0,0,Higher education,4
+694,Male,55-64,5,Widow,0,0,Incomplete higher,3
+695,Male,55-64,5,Widow,0,0,Lower secondary,1
+696,Male,55-64,5,Widow,0,0,Secondary / secondary special,2
+697,Male,55-64,5,Widow,1,1,Secondary / secondary special,2
+698,Male,55-64,5,Widow,2,2,Higher education,4
+699,Male,55-64,5,Widow,3+,3,Secondary / secondary special,2
+700,Male,65+,6,Civil marriage,0,0,Higher education,4
+701,Male,65+,6,Civil marriage,0,0,Incomplete higher,3
+702,Male,65+,6,Civil marriage,0,0,Lower secondary,1
+703,Male,65+,6,Civil marriage,0,0,Secondary / secondary special,2
+704,Male,65+,6,Civil marriage,1,1,Secondary / secondary special,2
+705,Male,65+,6,Married,0,0,Academic degree,5
+706,Male,65+,6,Married,0,0,Higher education,4
+707,Male,65+,6,Married,0,0,Incomplete higher,3
+708,Male,65+,6,Married,0,0,Lower secondary,1
+709,Male,65+,6,Married,0,0,Secondary / secondary special,2
+710,Male,65+,6,Married,1,1,Higher education,4
+711,Male,65+,6,Married,1,1,Secondary / secondary special,2
+712,Male,65+,6,Married,2,2,Higher education,4
+713,Male,65+,6,Married,2,2,Lower secondary,1
+714,Male,65+,6,Married,2,2,Secondary / secondary special,2
+715,Male,65+,6,Separated,0,0,Higher education,4
+716,Male,65+,6,Separated,0,0,Lower secondary,1
+717,Male,65+,6,Separated,0,0,Secondary / secondary special,2
+718,Male,65+,6,Separated,1,1,Higher education,4
+719,Male,65+,6,Separated,3+,3,Secondary / secondary special,2
+720,Male,65+,6,Single / not married,0,0,Higher education,4
+721,Male,65+,6,Single / not married,0,0,Lower secondary,1
+722,Male,65+,6,Single / not married,0,0,Secondary / secondary special,2
+723,Male,65+,6,Single / not married,1,1,Higher education,4
+724,Male,65+,6,Single / not married,1,1,Secondary / secondary special,2
+725,Male,65+,6,Widow,0,0,Higher education,4
+726,Male,65+,6,Widow,0,0,Incomplete higher,3
+727,Male,65+,6,Widow,0,0,Lower secondary,1
+728,Male,65+,6,Widow,0,0,Secondary / secondary special,2
+729,Male,65+,6,Widow,2,2,Higher education,4
+730,Unknown,25-34,2,Civil marriage,0,0,Incomplete higher,3
+731,Unknown,25-34,2,Married,1,1,Higher education,4
+732,Unknown,35-44,3,Married,2,2,Secondary / secondary special,2
+733,Unknown,55-64,5,Married,0,0,Secondary / secondary special,2

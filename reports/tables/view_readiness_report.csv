@@ -1,0 +1,100 @@
+area,check,status,detail
+Structure,All expected columns present,PASS,67 columns
+Structure,No unexpected extra columns,PASS,none
+Structure,No duplicate column names,PASS,none
+Grain,SK_ID_CURR has no NULLs,PASS,
+Grain,SK_ID_CURR is unique (1 row per application),PASS,0 duplicates
+Reconciliation,Row count equals staging table,PASS,"view 307,511 vs staging 307,511"
+Reconciliation,Row count equals validated total,PASS,"307,511 vs 307,511"
+Reconciliation,Difficulty cases equal staging table,PASS,"view 24,825 vs staging 24,825"
+Reconciliation,Difficulty cases equal validated total,PASS,"24,825 vs 24,825"
+Reconciliation,Total income equals staging table,PASS,"view 51,907,216,961 vs staging 51,907,216,961"
+Reconciliation,Total loan amount equals staging table,PASS,"view 184,207,084,196 vs staging 184,207,084,196"
+Reconciliation,Bureau credits summed over applications equal the direct-join row count,PASS,"1,465,325 vs 1,465,325  (proves the customer-level aggregation lost and duplicated nothing)"
+Reconciliation,TARGET only contains 0 or 1,PASS,0 rows
+Reconciliation,TARGET_LABEL matches TARGET,PASS,0 rows
+Completeness,Columns that must be complete have no NULLs,PASS,38 columns complete
+Completeness,No NULLs in columns not listed as by-design,PASS,none
+Completeness,Text columns with NULL (show as '(Blank)' in Power BI),PASS,none
+Categories,INCOME_BAND: labels as designed,PASS,5 labels
+Categories,AGE_GROUP: labels as designed,PASS,6 labels
+Categories,GENDER: labels as designed,PASS,3 labels
+Categories,CONTRACT_TYPE: labels as designed,PASS,2 labels
+Categories,TARGET_LABEL: labels as designed,PASS,2 labels
+Categories,BUREAU_HISTORY_GROUP: labels as designed,PASS,4 labels
+Categories,BUREAU_OVERDUE_GROUP: labels as designed,PASS,3 labels
+Categories,PREV_REFUSAL_GROUP: labels as designed,PASS,4 labels
+Categories,INST_LATE_GROUP: labels as designed,PASS,5 labels
+Categories,INST_SEVERE_LATE_GROUP: labels as designed,PASS,3 labels
+Categories,INST_UNDERPAID_GROUP: labels as designed,PASS,3 labels
+Categories,No leading/trailing spaces in text,PASS,clean
+Categories,No leaked codes (XNA / nan / None / empty),PASS,clean
+Categories,Groups with fewer than 100 applications,WARN,their difficulty rates are unstable -> group into 'Other' in the warehouse
+Visual readiness,Text columns with more than 30 distinct values,WARN,{'ORGANIZATION_TYPE': 58} -> too many for a slicer/legend; group into sectors
+Visual readiness,"Labels with numeric sort prefixes ('0. ', '1. ' ...)",INFO,"['INCOME_BAND', 'BUREAU_HISTORY_GROUP', 'PREV_REFUSAL_GROUP', 'INST_LATE_GROUP', 'INST_SEVERE_LATE_GROUP', 'INST_UNDERPAID_GROUP'] -> in the warehouse store a clean label and a separate sort-order column"
+Numeric,"AGE_YEARS within [18, 100]",PASS,0 rows
+Numeric,"INCOME within [1, inf]",PASS,0 rows
+Numeric,"LOAN_AMOUNT within [1, inf]",PASS,0 rows
+Numeric,"ANNUITY within [1, inf]",PASS,0 rows
+Numeric,"CNT_CHILDREN within [0, inf]",PASS,0 rows
+Numeric,"YEARS_EMPLOYED within [0, inf]",PASS,0 rows
+Numeric,"REGION_RATING within [1, 3]",PASS,0 rows
+Numeric,"EXT_SOURCE_1 within [0, 1]",PASS,0 rows
+Numeric,"EXT_SOURCE_2 within [0, 1]",PASS,0 rows
+Numeric,"EXT_SOURCE_3 within [0, 1]",PASS,0 rows
+Numeric,"PREV_REFUSAL_RATE within [0, 1]",PASS,0 rows
+Numeric,"INST_LATE_RATE within [0, 1]",PASS,0 rows
+Numeric,"BUREAU_LOAN_COUNT within [0, inf]",PASS,0 rows
+Numeric,"BUREAU_ACTIVE_COUNT within [0, inf]",PASS,0 rows
+Numeric,"BUREAU_CLOSED_COUNT within [0, inf]",PASS,0 rows
+Numeric,"BUREAU_OVERDUE_LOAN_COUNT within [0, inf]",PASS,0 rows
+Numeric,"PREV_APPLICATION_COUNT within [0, inf]",PASS,0 rows
+Numeric,"PREV_APPROVED_COUNT within [0, inf]",PASS,0 rows
+Numeric,"PREV_REFUSED_COUNT within [0, inf]",PASS,0 rows
+Numeric,"INST_COUNT within [0, inf]",PASS,0 rows
+Numeric,"INST_LATE_COUNT within [0, inf]",PASS,0 rows
+Numeric,"INST_LATE_30PLUS_COUNT within [0, inf]",PASS,0 rows
+Numeric,"INST_UNDERPAID_COUNT within [0, inf]",PASS,0 rows
+Numeric,EMPLOYMENT_NOT_REPORTED_FLAG only 0 or 1,PASS,0 rows
+Numeric,INCOME_OUTLIER_FLAG only 0 or 1,PASS,0 rows
+Numeric,HAS_BUREAU_HISTORY only 0 or 1,PASS,0 rows
+Numeric,BUREAU_DEBT_EXCEEDS_CREDIT_FLAG only 0 or 1,PASS,0 rows
+Numeric,HAS_PREVIOUS_APPLICATIONS only 0 or 1,PASS,0 rows
+Numeric,HAS_INSTALLMENT_HISTORY only 0 or 1,PASS,0 rows
+Numeric,"INCOME within [-inf, 1000000]",WARN,250 rows (0.08%) -> extreme incomes stretch axes; use income bands / medians
+Numeric,"CNT_CHILDREN within [-inf, 10]",WARN,8 rows (0.00%) -> unusually many children
+Numeric,"CNT_FAM_MEMBERS within [-inf, 10]",WARN,11 rows (0.00%) -> unusually large family
+Numeric,"CREDIT_INCOME_RATIO within [-inf, 30]",WARN,23 rows (0.01%) -> loan more than 30x income
+Numeric,"ANNUITY_INCOME_RATIO within [-inf, 1]",WARN,33 rows (0.01%) -> annual payment above income
+Numeric,"YEARS_EMPLOYED within [-inf, 50]",PASS,0 rows
+Numeric,"BUREAU_DEBT_TO_CREDIT_RATIO within [0, 1]",PASS,0 rows
+Numeric,"BUREAU_TOTAL_DEBT within [0, inf]",PASS,0 rows
+Numeric,"LOAN_TERM_MONTHS_EST within [3, 120]",PASS,0 rows
+Numeric,"INST_MAX_DAYS_LATE within [-inf, 365]",WARN,"2,825 rows (0.92%) -> more than a year late"
+Numeric,Extreme maximums (max > 5x the 99.9th percentile),WARN,"['INCOME', 'BUREAU_TOTAL_CREDIT', 'BUREAU_TOTAL_DEBT'] -> averages and axis scales will be distorted; use medians, bands or log scale"
+Numeric,Negative values are meaningful in INST_AVG_DAYS_LATE / INST_MAX_DAYS_LATE,INFO,negative = paid early. Label as 'days late (negative = early)' in dashboards
+Logic,HAS_BUREAU_HISTORY agrees with BUREAU_LOAN_COUNT,PASS,0 rows
+Logic,HAS_PREVIOUS_APPLICATIONS agrees with PREV_APPLICATION_COUNT,PASS,0 rows
+Logic,HAS_INSTALLMENT_HISTORY agrees with INST_COUNT,PASS,0 rows
+Logic,EMPLOYMENT_NOT_REPORTED_FLAG agrees with NULL YEARS_EMPLOYED,PASS,0 rows
+Logic,"INCOME_OUTLIER_FLAG agrees with INCOME > 1,000,000",PASS,0 rows
+Logic,INST_LATE_RATE is NULL only when there is no usable installment history,PASS,0 rows
+Logic,Bureau ACTIVE + CLOSED <= total credits,PASS,0 rows
+Logic,Bureau overdue credits <= total credits,PASS,0 rows
+Logic,Previous APPROVED + REFUSED <= total applications,PASS,0 rows
+Logic,Installments: 30+ late <= late <= total,PASS,0 rows
+Logic,Installments: no-payment-recorded <= total,PASS,0 rows
+Logic,Installments: underpaid <= total,PASS,0 rows
+Logic,CREDIT_INCOME_RATIO = LOAN_AMOUNT / INCOME,PASS,0 rows
+Logic,ANNUITY_INCOME_RATIO = ANNUITY / INCOME,PASS,0 rows
+Logic,INCOME_BAND matches the numbers behind it,PASS,0 rows
+Logic,AGE_GROUP matches the numbers behind it,PASS,0 rows
+Logic,BUREAU_HISTORY_GROUP matches the numbers behind it,PASS,0 rows
+Logic,BUREAU_OVERDUE_GROUP matches the numbers behind it,PASS,0 rows
+Logic,PREV_REFUSAL_GROUP matches the numbers behind it,PASS,0 rows
+Logic,INST_LATE_GROUP matches the numbers behind it,PASS,0 rows
+Logic,INST_SEVERE_LATE_GROUP matches the numbers behind it,PASS,0 rows
+Logic,INST_UNDERPAID_GROUP matches the numbers behind it,PASS,0 rows
+Visual readiness,Heavily skewed numeric columns (|skew| > 5),INFO,"{'INCOME': 391.6, 'INST_NO_PAYMENT_RECORDED': 104.9, 'BUREAU_TOTAL_CREDIT': 75.9, 'INST_AVG_DAYS_LATE': 54.8, 'BUREAU_TOTAL_DEBT': 38.6, 'INST_LATE_30PLUS_COUNT': 29.1, 'BUREAU_MAX_DAYS_OVERDUE': 23.0, 'INST_UNDERPAID_COUNT': 18.4, 'BUREAU_OVERDUE_LOAN_COUNT': 13.6, 'INST_MAX_DAYS_LATE': 13.1, 'DEF_60_CNT_SOCIAL_CIRCLE': 5.3, 'DEF_30_CNT_SOCIAL_CIRCLE': 5.2} -> prefer bands/medians over averages"
+Visual readiness,Constant (single-value) columns,PASS,none
+Visual readiness,Column names are technical (UPPER_SNAKE_CASE),INFO,61 columns -> rename to business-friendly names in the warehouse (e.g. 'Loan Amount')

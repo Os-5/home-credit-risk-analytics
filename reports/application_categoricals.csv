@@ -1,0 +1,17 @@
+column,unique,missing,top_values
+NAME_CONTRACT_TYPE,2,0,Cash loans=278232; Revolving loans=29279
+CODE_GENDER,3,0,F=202448; M=105059; XNA=4
+FLAG_OWN_CAR,2,0,N=202924; Y=104587
+FLAG_OWN_REALTY,2,0,Y=213312; N=94199
+NAME_TYPE_SUITE,7,1292,"Unaccompanied=248526; Family=40149; Spouse, partner=11370; Children=3267; Other_B=1770"
+NAME_INCOME_TYPE,8,0,Working=158774; Commercial associate=71617; Pensioner=55362; State servant=21703; Unemployed=22
+NAME_EDUCATION_TYPE,5,0,Secondary / secondary special=218391; Higher education=74863; Incomplete higher=10277; Lower secondary=3816; Academic degree=164
+NAME_FAMILY_STATUS,6,0,Married=196432; Single / not married=45444; Civil marriage=29775; Separated=19770; Widow=16088
+NAME_HOUSING_TYPE,6,0,House / apartment=272868; With parents=14840; Municipal apartment=11183; Rented apartment=4881; Office apartment=2617
+OCCUPATION_TYPE,18,96391,nan=96391; Laborers=55186; Sales staff=32102; Core staff=27570; Managers=21371
+WEEKDAY_APPR_PROCESS_START,7,0,TUESDAY=53901; WEDNESDAY=51934; MONDAY=50714; THURSDAY=50591; FRIDAY=50338
+ORGANIZATION_TYPE,58,0,Business Entity Type 3=67992; XNA=55374; Self-employed=38412; Other=16683; Medicine=11193
+FONDKAPREMONT_MODE,4,210295,nan=210295; reg oper account=73830; reg oper spec account=12080; not specified=5687; org spec account=5619
+HOUSETYPE_MODE,3,154297,nan=154297; block of flats=150503; specific housing=1499; terraced house=1212
+WALLSMATERIAL_MODE,7,156341,"nan=156341; Panel=66040; Stone, brick=64815; Block=9253; Wooden=5362"
+EMERGENCYSTATE_MODE,2,145755,No=159428; nan=145755; Yes=2328

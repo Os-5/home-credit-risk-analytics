@@ -1,0 +1,11 @@
+File,Size_MB,Column_Count
+application_test.csv,25.34,121
+application_train.csv,158.44,122
+bureau.csv,162.14,17
+bureau_balance.csv,358.19,3
+credit_card_balance.csv,404.91,23
+HomeCredit_columns_description.csv,0.04,5
+installments_payments.csv,689.62,8
+POS_CASH_balance.csv,374.51,8
+previous_application.csv,386.21,37
+sample_submission.csv,0.51,2

@@ -1,0 +1,74 @@
+﻿HouseholdKey,HousingType,OwnsCar,OwnsRealty,RegionRating
+1,Co-op apartment,No,No,1
+2,Co-op apartment,No,No,2
+3,Co-op apartment,No,No,3
+4,Co-op apartment,No,Yes,1
+5,Co-op apartment,No,Yes,2
+6,Co-op apartment,No,Yes,3
+7,Co-op apartment,Yes,No,1
+8,Co-op apartment,Yes,No,2
+9,Co-op apartment,Yes,No,3
+10,Co-op apartment,Yes,Yes,1
+11,Co-op apartment,Yes,Yes,2
+12,Co-op apartment,Yes,Yes,3
+13,House / apartment,No,No,1
+14,House / apartment,No,No,2
+15,House / apartment,No,No,3
+16,House / apartment,No,Yes,1
+17,House / apartment,No,Yes,2
+18,House / apartment,No,Yes,3
+19,House / apartment,Yes,No,1
+20,House / apartment,Yes,No,2
+21,House / apartment,Yes,No,3
+22,House / apartment,Yes,Yes,1
+23,House / apartment,Yes,Yes,2
+24,House / apartment,Yes,Yes,3
+25,Municipal apartment,No,No,1
+26,Municipal apartment,No,No,2
+27,Municipal apartment,No,No,3
+28,Municipal apartment,No,Yes,1
+29,Municipal apartment,No,Yes,2
+30,Municipal apartment,No,Yes,3
+31,Municipal apartment,Yes,No,1
+32,Municipal apartment,Yes,No,2
+33,Municipal apartment,Yes,No,3
+34,Municipal apartment,Yes,Yes,1
+35,Municipal apartment,Yes,Yes,2
+36,Municipal apartment,Yes,Yes,3
+37,Office apartment,No,No,1
+38,Office apartment,No,No,2
+39,Office apartment,No,No,3
+40,Office apartment,No,Yes,1
+41,Office apartment,No,Yes,2
+42,Office apartment,No,Yes,3
+43,Office apartment,Yes,No,1
+44,Office apartment,Yes,No,2
+45,Office apartment,Yes,No,3
+46,Office apartment,Yes,Yes,1
+47,Office apartment,Yes,Yes,2
+48,Office apartment,Yes,Yes,3
+49,Rented apartment,No,No,1
+50,Rented apartment,No,No,2
+51,Rented apartment,No,No,3
+52,Rented apartment,No,Yes,1
+53,Rented apartment,No,Yes,2
+54,Rented apartment,No,Yes,3
+55,Rented apartment,Yes,No,1
+56,Rented apartment,Yes,No,2
+57,Rented apartment,Yes,No,3
+58,Rented apartment,Yes,Yes,1
+59,Rented apartment,Yes,Yes,2
+60,Rented apartment,Yes,Yes,3
+-1,Unassigned,Unassigned,Unassigned,0
+61,With parents,No,No,1
+62,With parents,No,No,2
+63,With parents,No,No,3
+64,With parents,No,Yes,1
+65,With parents,No,Yes,2
+66,With parents,No,Yes,3
+67,With parents,Yes,No,1
+68,With parents,Yes,No,2
+69,With parents,Yes,No,3
+70,With parents,Yes,Yes,1
+71,With parents,Yes,Yes,2
+72,With parents,Yes,Yes,3

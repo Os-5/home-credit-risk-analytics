@@ -1,0 +1,42 @@
+﻿Measure,DisplayFolder,FormatString,Pages,Meaning,ExpectedAtFullPortfolio
+Applications,1 Core,"#,0",O A H P,Number of loan applications (one row per application).,"307,511"
+Difficulty Cases,1 Core,"#,0",O A H P,Applications with payment difficulties (TARGET = 1).,"24,825"
+Difficulty Rate,1 Core,0.0%,O A H P,Difficulty Cases / Applications. Never average this column; always recompute from the two counts.,8.07%
+Portfolio Applications,2 Baseline,"#,0",P,Total applications ignoring every slicer and filter.,"307,511"
+Portfolio Difficulty Cases,2 Baseline,"#,0",P,Total cases ignoring every slicer and filter.,"24,825"
+Portfolio Difficulty Rate,2 Baseline,0.0%,O A H P,Whole-portfolio rate. Use as the reference line on every rate chart.,8.07%
+Risk Index,3 Comparison,"0.00""x""",A H P,Segment rate / portfolio rate. 1.00x = average.,1.00x
+Rate Gap vs Portfolio (pp),3 Comparison,0.0,A H P,Percentage-point difference from the portfolio rate.,0.0
+Expected Cases,3 Comparison,"#,0",P,Cases the segment would have at the portfolio rate.,"24,825"
+Excess Cases,3 Comparison,"#,0",P,Cases above expectation. Combines rate and volume: ranks where the problem is.,0
+Share of Applications,4 Shares,0.0%,A H P,Segment's share of applications within the visual.,100%
+Share of Cases,4 Shares,0.0%,A H P,Segment's share of difficulty cases within the visual.,100%
+Rate CI Low,5 Reliability,0.0%,A H P,Lower end of the 95% Wilson interval. Use as error-bar minimum.,about 7.98%
+Rate CI High,5 Reliability,0.0%,A H P,Upper end of the 95% Wilson interval. Use as error-bar maximum.,about 8.17%
+Min Sample Size Value,5 Reliability,0,A H P,Minimum group size chosen with the slider (default 100).,100
+Is Reliable,5 Reliability,0,A H P,1 if the group has at least the minimum sample size.,1
+Difficulty Rate (Reliable),5 Reliability,0.0%,A H P,"Rate, but blank for groups below the minimum size. Use this on charts.",8.07%
+Is High Risk Segment,5 Reliability,0,P,"1 if reliable, statistically above the portfolio rate, and at least 20% higher.",0
+Excess Cases (High Risk Only),5 Reliability,"#,0",P,"Excess Cases, shown only for high-risk segments. Use for the priority ranking.",blank
+Segment Color,5 Reliability,(text),A H P,"Hex colour for 'Format by field value': red = high risk, teal = reliably below, grey = no clear difference, light grey = too small.",(colour)
+Rate Label,5 Reliability,(text),A H P,"Tooltip text: '10.7% (n = 72,429)'.","8.1%  (n = 307,511)"
+Rate Interval Label,5 Reliability,(text),A H P,Tooltip text: '9.9% to 10.5%'.,8.0% to 8.2%
+Sample Size Note,5 Reliability,(text),A H P,Warning shown in tooltips when the group is too small.,blank
+Average Loan Amount,6 KPIs,"#,0",O,Mean loan amount.,"about 599,026"
+Median Loan Amount,6 KPIs,"#,0",O,Median loan amount.,"513,531"
+Median Income,6 KPIs,"#,0",O A,Median income (robust to the 117M outlier).,"147,150"
+Average Income (Capped),6 KPIs,"#,0",A,"Average income with values above 1,000,000 capped.",not yet verified
+Median Credit to Income,6 KPIs,0.00,A,Median loan / income ratio.,not yet verified
+Median Age,6 KPIs,0.0,O A,Median age in years.,about 43.1
+% With Bureau History,6 KPIs,0.0%,O H,Share of applicants with at least one bureau credit.,85.7%
+% With Previous Applications,6 KPIs,0.0%,O H,Share of applicants with earlier Home Credit applications.,94.6%
+% With Installment History,6 KPIs,0.0%,O H,Share with at least one earlier installment that has a recorded payment.,94.8%
+Installment Late Share,7 History,0.0%,H,Late installments / installments with a recorded payment (ratio of sums).,read from report
+Previous Refusal Share,7 History,0.0%,H,Refused / total earlier applications (ratio of sums).,read from report
+Bureau Debt to Credit,7 History,0.0%,H,Total bureau debt / total bureau credit (ratio of sums).,read from report
+Title - Overview,8 Titles,(text),O,"KPI strip text: applications, cases and rate for the current selection.","307,511 applications | 24,825 difficulty cases | 8.1% difficulty rate"
+Title - Late Payment,8 Titles,(text),H,Finding title for the repayment-behaviour chart.,...are 26% of applications but 35% of difficulty cases
+Title - Refusals,8 Titles,(text),H,Finding title for the previous-refusals chart.,"...14.2% difficulty rate, 1.8x the portfolio rate"
+Title - No Bureau Record,8 Titles,(text),H,Finding title for the thin-file group.,...are 14% of applications but 18% of difficulty cases
+Title - Occupation,8 Titles,(text),A,Finding title for the occupation chart.,"Laborers ... about 24% of cases, about 10.6% rate vs 8.1%"
+Title - Age,8 Titles,(text),A,Descriptive finding title for the age chart (protected attribute: describe only).,"25-34 ... about 31% of cases, about 10.7% rate vs 8.1%"

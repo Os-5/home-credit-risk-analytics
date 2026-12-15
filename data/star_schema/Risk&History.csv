@@ -1,0 +1,343 @@
+﻿RiskHistoryKey,BureauHistoryGroup,BureauHistorySort,BureauOverdueGroup,BureauOverdueSort,PreviousRefusalGroup,PreviousRefusalSort,InstallmentLateGroup,InstallmentLateSort,InstallmentSevereLateGroup,InstallmentSevereLateSort,InstallmentUnderpaidGroup,InstallmentUnderpaidSort
+-1,Unassigned,99,Unassigned,99,Unassigned,99,Unassigned,99,Unassigned,99,Unassigned,99
+1,1-3 credits,1,Has overdue credit,2,Mostly refused,3,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+2,1-3 credits,1,Has overdue credit,2,Mostly refused,3,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+3,1-3 credits,1,Has overdue credit,2,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+4,1-3 credits,1,Has overdue credit,2,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+5,1-3 credits,1,Has overdue credit,2,Mostly refused,3,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+6,1-3 credits,1,Has overdue credit,2,Mostly refused,3,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+7,1-3 credits,1,Has overdue credit,2,Mostly refused,3,Never late,1,Never 30+ days late,1,Always paid in full,1
+8,1-3 credits,1,Has overdue credit,2,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+9,1-3 credits,1,Has overdue credit,2,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+10,1-3 credits,1,Has overdue credit,2,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+11,1-3 credits,1,Has overdue credit,2,Never refused,1,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+12,1-3 credits,1,Has overdue credit,2,Never refused,1,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+13,1-3 credits,1,Has overdue credit,2,Never refused,1,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+14,1-3 credits,1,Has overdue credit,2,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+15,1-3 credits,1,Has overdue credit,2,Never refused,1,Never late,1,Never 30+ days late,1,Always paid in full,1
+16,1-3 credits,1,Has overdue credit,2,Never refused,1,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+17,1-3 credits,1,Has overdue credit,2,Never refused,1,No installment history,0,No installment history,0,No installment history,0
+18,1-3 credits,1,Has overdue credit,2,No previous applications,0,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+19,1-3 credits,1,Has overdue credit,2,No previous applications,0,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+20,1-3 credits,1,Has overdue credit,2,No previous applications,0,No installment history,0,No installment history,0,No installment history,0
+21,1-3 credits,1,Has overdue credit,2,Some refusals,2,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+22,1-3 credits,1,Has overdue credit,2,Some refusals,2,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+23,1-3 credits,1,Has overdue credit,2,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+24,1-3 credits,1,Has overdue credit,2,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+25,1-3 credits,1,Has overdue credit,2,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+26,1-3 credits,1,Has overdue credit,2,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+27,1-3 credits,1,Has overdue credit,2,Some refusals,2,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+28,1-3 credits,1,Has overdue credit,2,Some refusals,2,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+29,1-3 credits,1,Has overdue credit,2,Some refusals,2,Never late,1,Never 30+ days late,1,Always paid in full,1
+30,1-3 credits,1,No overdue credit,1,Mostly refused,3,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+31,1-3 credits,1,No overdue credit,1,Mostly refused,3,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+32,1-3 credits,1,No overdue credit,1,Mostly refused,3,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+33,1-3 credits,1,No overdue credit,1,Mostly refused,3,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+34,1-3 credits,1,No overdue credit,1,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+35,1-3 credits,1,No overdue credit,1,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+36,1-3 credits,1,No overdue credit,1,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+37,1-3 credits,1,No overdue credit,1,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+38,1-3 credits,1,No overdue credit,1,Mostly refused,3,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+39,1-3 credits,1,No overdue credit,1,Mostly refused,3,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+40,1-3 credits,1,No overdue credit,1,Mostly refused,3,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+41,1-3 credits,1,No overdue credit,1,Mostly refused,3,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+42,1-3 credits,1,No overdue credit,1,Mostly refused,3,Never late,1,Never 30+ days late,1,Always paid in full,1
+43,1-3 credits,1,No overdue credit,1,Mostly refused,3,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+44,1-3 credits,1,No overdue credit,1,Mostly refused,3,No installment history,0,No installment history,0,No installment history,0
+45,1-3 credits,1,No overdue credit,1,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+46,1-3 credits,1,No overdue credit,1,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+47,1-3 credits,1,No overdue credit,1,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+48,1-3 credits,1,No overdue credit,1,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+49,1-3 credits,1,No overdue credit,1,Never refused,1,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+50,1-3 credits,1,No overdue credit,1,Never refused,1,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+51,1-3 credits,1,No overdue credit,1,Never refused,1,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+52,1-3 credits,1,No overdue credit,1,Never refused,1,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+53,1-3 credits,1,No overdue credit,1,Never refused,1,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+54,1-3 credits,1,No overdue credit,1,Never refused,1,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+55,1-3 credits,1,No overdue credit,1,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+56,1-3 credits,1,No overdue credit,1,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+57,1-3 credits,1,No overdue credit,1,Never refused,1,Never late,1,Never 30+ days late,1,Always paid in full,1
+58,1-3 credits,1,No overdue credit,1,Never refused,1,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+59,1-3 credits,1,No overdue credit,1,Never refused,1,No installment history,0,No installment history,0,No installment history,0
+60,1-3 credits,1,No overdue credit,1,No previous applications,0,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+61,1-3 credits,1,No overdue credit,1,No previous applications,0,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+62,1-3 credits,1,No overdue credit,1,No previous applications,0,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+63,1-3 credits,1,No overdue credit,1,No previous applications,0,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+64,1-3 credits,1,No overdue credit,1,No previous applications,0,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+65,1-3 credits,1,No overdue credit,1,No previous applications,0,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+66,1-3 credits,1,No overdue credit,1,No previous applications,0,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+67,1-3 credits,1,No overdue credit,1,No previous applications,0,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+68,1-3 credits,1,No overdue credit,1,No previous applications,0,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+69,1-3 credits,1,No overdue credit,1,No previous applications,0,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+70,1-3 credits,1,No overdue credit,1,No previous applications,0,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+71,1-3 credits,1,No overdue credit,1,No previous applications,0,Never late,1,Never 30+ days late,1,Always paid in full,1
+72,1-3 credits,1,No overdue credit,1,No previous applications,0,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+73,1-3 credits,1,No overdue credit,1,No previous applications,0,No installment history,0,No installment history,0,No installment history,0
+74,1-3 credits,1,No overdue credit,1,Some refusals,2,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+75,1-3 credits,1,No overdue credit,1,Some refusals,2,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+76,1-3 credits,1,No overdue credit,1,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+77,1-3 credits,1,No overdue credit,1,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+78,1-3 credits,1,No overdue credit,1,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+79,1-3 credits,1,No overdue credit,1,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+80,1-3 credits,1,No overdue credit,1,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+81,1-3 credits,1,No overdue credit,1,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+82,1-3 credits,1,No overdue credit,1,Some refusals,2,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+83,1-3 credits,1,No overdue credit,1,Some refusals,2,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+84,1-3 credits,1,No overdue credit,1,Some refusals,2,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+85,1-3 credits,1,No overdue credit,1,Some refusals,2,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+86,1-3 credits,1,No overdue credit,1,Some refusals,2,Never late,1,Never 30+ days late,1,Always paid in full,1
+87,1-3 credits,1,No overdue credit,1,Some refusals,2,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+88,1-3 credits,1,No overdue credit,1,Some refusals,2,No installment history,0,No installment history,0,No installment history,0
+89,4-7 credits,2,Has overdue credit,2,Mostly refused,3,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+90,4-7 credits,2,Has overdue credit,2,Mostly refused,3,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+91,4-7 credits,2,Has overdue credit,2,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+92,4-7 credits,2,Has overdue credit,2,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+93,4-7 credits,2,Has overdue credit,2,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+94,4-7 credits,2,Has overdue credit,2,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+95,4-7 credits,2,Has overdue credit,2,Mostly refused,3,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+96,4-7 credits,2,Has overdue credit,2,Mostly refused,3,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+97,4-7 credits,2,Has overdue credit,2,Mostly refused,3,Never late,1,Never 30+ days late,1,Always paid in full,1
+98,4-7 credits,2,Has overdue credit,2,Mostly refused,3,No installment history,0,No installment history,0,No installment history,0
+99,4-7 credits,2,Has overdue credit,2,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+100,4-7 credits,2,Has overdue credit,2,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+101,4-7 credits,2,Has overdue credit,2,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+102,4-7 credits,2,Has overdue credit,2,Never refused,1,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+103,4-7 credits,2,Has overdue credit,2,Never refused,1,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+104,4-7 credits,2,Has overdue credit,2,Never refused,1,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+105,4-7 credits,2,Has overdue credit,2,Never refused,1,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+106,4-7 credits,2,Has overdue credit,2,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+107,4-7 credits,2,Has overdue credit,2,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+108,4-7 credits,2,Has overdue credit,2,Never refused,1,Never late,1,Never 30+ days late,1,Always paid in full,1
+109,4-7 credits,2,Has overdue credit,2,Never refused,1,No installment history,0,No installment history,0,No installment history,0
+110,4-7 credits,2,Has overdue credit,2,No previous applications,0,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+111,4-7 credits,2,Has overdue credit,2,No previous applications,0,Never late,1,Never 30+ days late,1,Always paid in full,1
+112,4-7 credits,2,Has overdue credit,2,No previous applications,0,No installment history,0,No installment history,0,No installment history,0
+113,4-7 credits,2,Has overdue credit,2,Some refusals,2,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+114,4-7 credits,2,Has overdue credit,2,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+115,4-7 credits,2,Has overdue credit,2,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+116,4-7 credits,2,Has overdue credit,2,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+117,4-7 credits,2,Has overdue credit,2,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+118,4-7 credits,2,Has overdue credit,2,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+119,4-7 credits,2,Has overdue credit,2,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+120,4-7 credits,2,Has overdue credit,2,Some refusals,2,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+121,4-7 credits,2,Has overdue credit,2,Some refusals,2,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+122,4-7 credits,2,Has overdue credit,2,Some refusals,2,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+123,4-7 credits,2,Has overdue credit,2,Some refusals,2,Never late,1,Never 30+ days late,1,Always paid in full,1
+124,4-7 credits,2,No overdue credit,1,Mostly refused,3,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+125,4-7 credits,2,No overdue credit,1,Mostly refused,3,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+126,4-7 credits,2,No overdue credit,1,Mostly refused,3,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+127,4-7 credits,2,No overdue credit,1,Mostly refused,3,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+128,4-7 credits,2,No overdue credit,1,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+129,4-7 credits,2,No overdue credit,1,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+130,4-7 credits,2,No overdue credit,1,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+131,4-7 credits,2,No overdue credit,1,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+132,4-7 credits,2,No overdue credit,1,Mostly refused,3,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+133,4-7 credits,2,No overdue credit,1,Mostly refused,3,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+134,4-7 credits,2,No overdue credit,1,Mostly refused,3,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+135,4-7 credits,2,No overdue credit,1,Mostly refused,3,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+136,4-7 credits,2,No overdue credit,1,Mostly refused,3,Never late,1,Never 30+ days late,1,Always paid in full,1
+137,4-7 credits,2,No overdue credit,1,Mostly refused,3,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+138,4-7 credits,2,No overdue credit,1,Mostly refused,3,No installment history,0,No installment history,0,No installment history,0
+139,4-7 credits,2,No overdue credit,1,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+140,4-7 credits,2,No overdue credit,1,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+141,4-7 credits,2,No overdue credit,1,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+142,4-7 credits,2,No overdue credit,1,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+143,4-7 credits,2,No overdue credit,1,Never refused,1,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+144,4-7 credits,2,No overdue credit,1,Never refused,1,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+145,4-7 credits,2,No overdue credit,1,Never refused,1,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+146,4-7 credits,2,No overdue credit,1,Never refused,1,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+147,4-7 credits,2,No overdue credit,1,Never refused,1,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+148,4-7 credits,2,No overdue credit,1,Never refused,1,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+149,4-7 credits,2,No overdue credit,1,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+150,4-7 credits,2,No overdue credit,1,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+151,4-7 credits,2,No overdue credit,1,Never refused,1,Never late,1,Never 30+ days late,1,Always paid in full,1
+152,4-7 credits,2,No overdue credit,1,Never refused,1,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+153,4-7 credits,2,No overdue credit,1,Never refused,1,No installment history,0,No installment history,0,No installment history,0
+154,4-7 credits,2,No overdue credit,1,No previous applications,0,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+155,4-7 credits,2,No overdue credit,1,No previous applications,0,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+156,4-7 credits,2,No overdue credit,1,No previous applications,0,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+157,4-7 credits,2,No overdue credit,1,No previous applications,0,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+158,4-7 credits,2,No overdue credit,1,No previous applications,0,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+159,4-7 credits,2,No overdue credit,1,No previous applications,0,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+160,4-7 credits,2,No overdue credit,1,No previous applications,0,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+161,4-7 credits,2,No overdue credit,1,No previous applications,0,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+162,4-7 credits,2,No overdue credit,1,No previous applications,0,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+163,4-7 credits,2,No overdue credit,1,No previous applications,0,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+164,4-7 credits,2,No overdue credit,1,No previous applications,0,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+165,4-7 credits,2,No overdue credit,1,No previous applications,0,Never late,1,Never 30+ days late,1,Always paid in full,1
+166,4-7 credits,2,No overdue credit,1,No previous applications,0,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+167,4-7 credits,2,No overdue credit,1,No previous applications,0,No installment history,0,No installment history,0,No installment history,0
+168,4-7 credits,2,No overdue credit,1,Some refusals,2,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+169,4-7 credits,2,No overdue credit,1,Some refusals,2,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+170,4-7 credits,2,No overdue credit,1,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+171,4-7 credits,2,No overdue credit,1,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+172,4-7 credits,2,No overdue credit,1,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+173,4-7 credits,2,No overdue credit,1,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+174,4-7 credits,2,No overdue credit,1,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+175,4-7 credits,2,No overdue credit,1,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+176,4-7 credits,2,No overdue credit,1,Some refusals,2,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+177,4-7 credits,2,No overdue credit,1,Some refusals,2,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+178,4-7 credits,2,No overdue credit,1,Some refusals,2,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+179,4-7 credits,2,No overdue credit,1,Some refusals,2,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+180,4-7 credits,2,No overdue credit,1,Some refusals,2,Never late,1,Never 30+ days late,1,Always paid in full,1
+181,4-7 credits,2,No overdue credit,1,Some refusals,2,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+182,4-7 credits,2,No overdue credit,1,Some refusals,2,No installment history,0,No installment history,0,No installment history,0
+183,8+ credits,3,Has overdue credit,2,Mostly refused,3,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+184,8+ credits,3,Has overdue credit,2,Mostly refused,3,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+185,8+ credits,3,Has overdue credit,2,Mostly refused,3,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+186,8+ credits,3,Has overdue credit,2,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+187,8+ credits,3,Has overdue credit,2,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+188,8+ credits,3,Has overdue credit,2,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+189,8+ credits,3,Has overdue credit,2,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+190,8+ credits,3,Has overdue credit,2,Mostly refused,3,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+191,8+ credits,3,Has overdue credit,2,Mostly refused,3,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+192,8+ credits,3,Has overdue credit,2,Mostly refused,3,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+193,8+ credits,3,Has overdue credit,2,Mostly refused,3,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+194,8+ credits,3,Has overdue credit,2,Mostly refused,3,Never late,1,Never 30+ days late,1,Always paid in full,1
+195,8+ credits,3,Has overdue credit,2,Mostly refused,3,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+196,8+ credits,3,Has overdue credit,2,Mostly refused,3,No installment history,0,No installment history,0,No installment history,0
+197,8+ credits,3,Has overdue credit,2,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+198,8+ credits,3,Has overdue credit,2,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+199,8+ credits,3,Has overdue credit,2,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+200,8+ credits,3,Has overdue credit,2,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+201,8+ credits,3,Has overdue credit,2,Never refused,1,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+202,8+ credits,3,Has overdue credit,2,Never refused,1,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+203,8+ credits,3,Has overdue credit,2,Never refused,1,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+204,8+ credits,3,Has overdue credit,2,Never refused,1,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+205,8+ credits,3,Has overdue credit,2,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+206,8+ credits,3,Has overdue credit,2,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+207,8+ credits,3,Has overdue credit,2,Never refused,1,Never late,1,Never 30+ days late,1,Always paid in full,1
+208,8+ credits,3,Has overdue credit,2,Never refused,1,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+209,8+ credits,3,Has overdue credit,2,Never refused,1,No installment history,0,No installment history,0,No installment history,0
+210,8+ credits,3,Has overdue credit,2,No previous applications,0,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+211,8+ credits,3,Has overdue credit,2,No previous applications,0,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+212,8+ credits,3,Has overdue credit,2,No previous applications,0,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+213,8+ credits,3,Has overdue credit,2,No previous applications,0,Never late,1,Never 30+ days late,1,Always paid in full,1
+214,8+ credits,3,Has overdue credit,2,No previous applications,0,No installment history,0,No installment history,0,No installment history,0
+215,8+ credits,3,Has overdue credit,2,Some refusals,2,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+216,8+ credits,3,Has overdue credit,2,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+217,8+ credits,3,Has overdue credit,2,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+218,8+ credits,3,Has overdue credit,2,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+219,8+ credits,3,Has overdue credit,2,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+220,8+ credits,3,Has overdue credit,2,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+221,8+ credits,3,Has overdue credit,2,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+222,8+ credits,3,Has overdue credit,2,Some refusals,2,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+223,8+ credits,3,Has overdue credit,2,Some refusals,2,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+224,8+ credits,3,Has overdue credit,2,Some refusals,2,Never late,1,Never 30+ days late,1,Always paid in full,1
+225,8+ credits,3,Has overdue credit,2,Some refusals,2,No installment history,0,No installment history,0,No installment history,0
+226,8+ credits,3,No overdue credit,1,Mostly refused,3,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+227,8+ credits,3,No overdue credit,1,Mostly refused,3,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+228,8+ credits,3,No overdue credit,1,Mostly refused,3,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+229,8+ credits,3,No overdue credit,1,Mostly refused,3,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+230,8+ credits,3,No overdue credit,1,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+231,8+ credits,3,No overdue credit,1,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+232,8+ credits,3,No overdue credit,1,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+233,8+ credits,3,No overdue credit,1,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+234,8+ credits,3,No overdue credit,1,Mostly refused,3,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+235,8+ credits,3,No overdue credit,1,Mostly refused,3,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+236,8+ credits,3,No overdue credit,1,Mostly refused,3,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+237,8+ credits,3,No overdue credit,1,Mostly refused,3,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+238,8+ credits,3,No overdue credit,1,Mostly refused,3,Never late,1,Never 30+ days late,1,Always paid in full,1
+239,8+ credits,3,No overdue credit,1,Mostly refused,3,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+240,8+ credits,3,No overdue credit,1,Mostly refused,3,No installment history,0,No installment history,0,No installment history,0
+241,8+ credits,3,No overdue credit,1,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+242,8+ credits,3,No overdue credit,1,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+243,8+ credits,3,No overdue credit,1,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+244,8+ credits,3,No overdue credit,1,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+245,8+ credits,3,No overdue credit,1,Never refused,1,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+246,8+ credits,3,No overdue credit,1,Never refused,1,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+247,8+ credits,3,No overdue credit,1,Never refused,1,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+248,8+ credits,3,No overdue credit,1,Never refused,1,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+249,8+ credits,3,No overdue credit,1,Never refused,1,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+250,8+ credits,3,No overdue credit,1,Never refused,1,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+251,8+ credits,3,No overdue credit,1,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+252,8+ credits,3,No overdue credit,1,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+253,8+ credits,3,No overdue credit,1,Never refused,1,Never late,1,Never 30+ days late,1,Always paid in full,1
+254,8+ credits,3,No overdue credit,1,Never refused,1,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+255,8+ credits,3,No overdue credit,1,Never refused,1,No installment history,0,No installment history,0,No installment history,0
+256,8+ credits,3,No overdue credit,1,No previous applications,0,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+257,8+ credits,3,No overdue credit,1,No previous applications,0,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+258,8+ credits,3,No overdue credit,1,No previous applications,0,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+259,8+ credits,3,No overdue credit,1,No previous applications,0,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+260,8+ credits,3,No overdue credit,1,No previous applications,0,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+261,8+ credits,3,No overdue credit,1,No previous applications,0,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+262,8+ credits,3,No overdue credit,1,No previous applications,0,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+263,8+ credits,3,No overdue credit,1,No previous applications,0,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+264,8+ credits,3,No overdue credit,1,No previous applications,0,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+265,8+ credits,3,No overdue credit,1,No previous applications,0,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+266,8+ credits,3,No overdue credit,1,No previous applications,0,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+267,8+ credits,3,No overdue credit,1,No previous applications,0,Never late,1,Never 30+ days late,1,Always paid in full,1
+268,8+ credits,3,No overdue credit,1,No previous applications,0,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+269,8+ credits,3,No overdue credit,1,No previous applications,0,No installment history,0,No installment history,0,No installment history,0
+270,8+ credits,3,No overdue credit,1,Some refusals,2,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+271,8+ credits,3,No overdue credit,1,Some refusals,2,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+272,8+ credits,3,No overdue credit,1,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+273,8+ credits,3,No overdue credit,1,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+274,8+ credits,3,No overdue credit,1,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+275,8+ credits,3,No overdue credit,1,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+276,8+ credits,3,No overdue credit,1,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+277,8+ credits,3,No overdue credit,1,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+278,8+ credits,3,No overdue credit,1,Some refusals,2,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+279,8+ credits,3,No overdue credit,1,Some refusals,2,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+280,8+ credits,3,No overdue credit,1,Some refusals,2,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+281,8+ credits,3,No overdue credit,1,Some refusals,2,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+282,8+ credits,3,No overdue credit,1,Some refusals,2,Never late,1,Never 30+ days late,1,Always paid in full,1
+283,8+ credits,3,No overdue credit,1,Some refusals,2,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+284,8+ credits,3,No overdue credit,1,Some refusals,2,No installment history,0,No installment history,0,No installment history,0
+285,No bureau record,0,No bureau record,0,Mostly refused,3,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+286,No bureau record,0,No bureau record,0,Mostly refused,3,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+287,No bureau record,0,No bureau record,0,Mostly refused,3,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+288,No bureau record,0,No bureau record,0,Mostly refused,3,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+289,No bureau record,0,No bureau record,0,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+290,No bureau record,0,No bureau record,0,Mostly refused,3,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+291,No bureau record,0,No bureau record,0,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+292,No bureau record,0,No bureau record,0,Mostly refused,3,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+293,No bureau record,0,No bureau record,0,Mostly refused,3,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+294,No bureau record,0,No bureau record,0,Mostly refused,3,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+295,No bureau record,0,No bureau record,0,Mostly refused,3,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+296,No bureau record,0,No bureau record,0,Mostly refused,3,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+297,No bureau record,0,No bureau record,0,Mostly refused,3,Never late,1,Never 30+ days late,1,Always paid in full,1
+298,No bureau record,0,No bureau record,0,Mostly refused,3,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+299,No bureau record,0,No bureau record,0,Mostly refused,3,No installment history,0,No installment history,0,No installment history,0
+300,No bureau record,0,No bureau record,0,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+301,No bureau record,0,No bureau record,0,Never refused,1,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+302,No bureau record,0,No bureau record,0,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+303,No bureau record,0,No bureau record,0,Never refused,1,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+304,No bureau record,0,No bureau record,0,Never refused,1,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+305,No bureau record,0,No bureau record,0,Never refused,1,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+306,No bureau record,0,No bureau record,0,Never refused,1,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+307,No bureau record,0,No bureau record,0,Never refused,1,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+308,No bureau record,0,No bureau record,0,Never refused,1,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+309,No bureau record,0,No bureau record,0,Never refused,1,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+310,No bureau record,0,No bureau record,0,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+311,No bureau record,0,No bureau record,0,Never refused,1,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+312,No bureau record,0,No bureau record,0,Never refused,1,Never late,1,Never 30+ days late,1,Always paid in full,1
+313,No bureau record,0,No bureau record,0,Never refused,1,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+314,No bureau record,0,No bureau record,0,Never refused,1,No installment history,0,No installment history,0,No installment history,0
+315,No bureau record,0,No bureau record,0,No previous applications,0,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+316,No bureau record,0,No bureau record,0,No previous applications,0,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+317,No bureau record,0,No bureau record,0,No previous applications,0,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+318,No bureau record,0,No bureau record,0,No previous applications,0,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+319,No bureau record,0,No bureau record,0,No previous applications,0,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+320,No bureau record,0,No bureau record,0,No previous applications,0,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+321,No bureau record,0,No bureau record,0,No previous applications,0,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+322,No bureau record,0,No bureau record,0,No previous applications,0,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+323,No bureau record,0,No bureau record,0,No previous applications,0,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+324,No bureau record,0,No bureau record,0,No previous applications,0,Never late,1,Never 30+ days late,1,Always paid in full,1
+325,No bureau record,0,No bureau record,0,No previous applications,0,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+326,No bureau record,0,No bureau record,0,No previous applications,0,No installment history,0,No installment history,0,No installment history,0
+327,No bureau record,0,No bureau record,0,Some refusals,2,Late in 10-30%,3,Ever 30+ days late,2,Always paid in full,1
+328,No bureau record,0,No bureau record,0,Some refusals,2,Late in 10-30%,3,Ever 30+ days late,2,Has underpaid installments,2
+329,No bureau record,0,No bureau record,0,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Always paid in full,1
+330,No bureau record,0,No bureau record,0,Some refusals,2,Late in 10-30%,3,Never 30+ days late,1,Has underpaid installments,2
+331,No bureau record,0,No bureau record,0,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Always paid in full,1
+332,No bureau record,0,No bureau record,0,Some refusals,2,Late in over 30%,4,Ever 30+ days late,2,Has underpaid installments,2
+333,No bureau record,0,No bureau record,0,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Always paid in full,1
+334,No bureau record,0,No bureau record,0,Some refusals,2,Late in over 30%,4,Never 30+ days late,1,Has underpaid installments,2
+335,No bureau record,0,No bureau record,0,Some refusals,2,Late in up to 10% of installments,2,Ever 30+ days late,2,Always paid in full,1
+336,No bureau record,0,No bureau record,0,Some refusals,2,Late in up to 10% of installments,2,Ever 30+ days late,2,Has underpaid installments,2
+337,No bureau record,0,No bureau record,0,Some refusals,2,Late in up to 10% of installments,2,Never 30+ days late,1,Always paid in full,1
+338,No bureau record,0,No bureau record,0,Some refusals,2,Late in up to 10% of installments,2,Never 30+ days late,1,Has underpaid installments,2
+339,No bureau record,0,No bureau record,0,Some refusals,2,Never late,1,Never 30+ days late,1,Always paid in full,1
+340,No bureau record,0,No bureau record,0,Some refusals,2,Never late,1,Never 30+ days late,1,Has underpaid installments,2
+341,No bureau record,0,No bureau record,0,Some refusals,2,No installment history,0,No installment history,0,No installment history,0

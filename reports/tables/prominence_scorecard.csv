@@ -1,0 +1,18 @@
+variable,theme,tier,cramers_v_adj,rate_spread_x,highest_segment,pct_of_cases_in_higher_risk_segments,gradient_rho,note
+OCCUPATION,Applicant profile,LEAD,0.0798,3.55,"Low-skill Laborers (17.2%, n=2,093)",10.2,,
+AGE_GROUP,Applicant profile,LEAD,0.0772,3.36,"20-24 (12.3%, n=12,233)",9.6,-0.077,"Protected-type attribute: describe it, never recommend acting on it"
+PREV_REFUSAL_GROUP,Borrowing history,LEAD,0.0722,2.38,"3. Mostly refused (14.2%, n=22,165)",5.4,0.063,
+INST_LATE_GROUP,Repayment behaviour,LEAD,0.068,2.16,"4. Late in over 30% (12.9%, n=23,765)",8.9,0.061,
+BUREAU_OVERDUE_GROUP,Borrowing history,LEAD,0.0441,2.09,"Has overdue credit (15.9%, n=3,397)",4.7,,
+INCOME_TYPE,Applicant profile,SUPPORT,0.0637,1.78,"Working (9.6%, n=158,774)",0.0,,
+EDUCATION,Applicant profile,SUPPORT,0.0575,2.04,"Lower secondary (10.9%, n=3,816)",0.4,,
+GENDER,Applicant profile,SUPPORT,0.0547,1.45,"M (10.1%, n=105,059)",8.8,,"Protected-type attribute: describe it, never recommend acting on it"
+FAMILY_STATUS,Applicant profile,SUPPORT,0.0403,1.71,"Civil marriage (9.9%, n=29,775)",5.4,,"Protected-type attribute: describe it, never recommend acting on it"
+HOUSING_TYPE,Applicant profile,SUPPORT,0.0368,1.87,"Rented apartment (12.3%, n=4,881)",3.0,,
+CONTRACT_TYPE,Loan,SUPPORT,0.0308,1.52,"Cash loans (8.3%, n=278,232)",0.0,,
+INST_UNDERPAID_GROUP,Repayment behaviour,SUPPORT,0.0305,2.62,"2. Has underpaid installments (15.7%, n=2,488)",0.8,,
+INST_SEVERE_LATE_GROUP,Repayment behaviour,SUPPORT,0.0295,1.79,"2. Ever 30+ days late (10.7%, n=18,939)",2.0,,
+BUREAU_HISTORY_GROUP,Borrowing history,CONTEXT,0.0328,1.39,"0. No bureau record (10.1%, n=44,020)",3.6,-0.004,
+INCOME_BAND,Applicant profile,CONTEXT,0.0252,1.35,"2. 90K-135K (8.6%, n=78,238)",0.0,-0.018,
+CREDIT_INCOME_QUINTILE,Affordability,CONTEXT,0.0243,1.23,"Q3 (8.9%, n=61,604)",0.0,-0.002,
+ANNUITY_INCOME_QUINTILE,Affordability,CONTEXT,0.0192,1.21,"Q4 (8.7%, n=61,521)",0.0,0.018,

@@ -1,0 +1,322 @@
+﻿EmploymentKey,IncomeSource,IncomeSourceDetail,OccupationType,EmploymentTenureBand,EmploymentTenureSort
+-1,Unassigned,Unassigned,Unassigned,Unassigned,99
+1,Commercial associate,Commercial associate,Accountants,1-3 years,2
+2,Commercial associate,Commercial associate,Accountants,10+ years,5
+3,Commercial associate,Commercial associate,Accountants,3-5 years,3
+4,Commercial associate,Commercial associate,Accountants,5-10 years,4
+5,Commercial associate,Commercial associate,Accountants,Under 1 year,1
+6,Commercial associate,Commercial associate,Cleaning staff,1-3 years,2
+7,Commercial associate,Commercial associate,Cleaning staff,10+ years,5
+8,Commercial associate,Commercial associate,Cleaning staff,3-5 years,3
+9,Commercial associate,Commercial associate,Cleaning staff,5-10 years,4
+10,Commercial associate,Commercial associate,Cleaning staff,Under 1 year,1
+11,Commercial associate,Commercial associate,Cooking staff,1-3 years,2
+12,Commercial associate,Commercial associate,Cooking staff,10+ years,5
+13,Commercial associate,Commercial associate,Cooking staff,3-5 years,3
+14,Commercial associate,Commercial associate,Cooking staff,5-10 years,4
+15,Commercial associate,Commercial associate,Cooking staff,Under 1 year,1
+16,Commercial associate,Commercial associate,Core staff,1-3 years,2
+17,Commercial associate,Commercial associate,Core staff,10+ years,5
+18,Commercial associate,Commercial associate,Core staff,3-5 years,3
+19,Commercial associate,Commercial associate,Core staff,5-10 years,4
+20,Commercial associate,Commercial associate,Core staff,Under 1 year,1
+21,Commercial associate,Commercial associate,Drivers,1-3 years,2
+22,Commercial associate,Commercial associate,Drivers,10+ years,5
+23,Commercial associate,Commercial associate,Drivers,3-5 years,3
+24,Commercial associate,Commercial associate,Drivers,5-10 years,4
+25,Commercial associate,Commercial associate,Drivers,Under 1 year,1
+26,Commercial associate,Commercial associate,High skill tech staff,1-3 years,2
+27,Commercial associate,Commercial associate,High skill tech staff,10+ years,5
+28,Commercial associate,Commercial associate,High skill tech staff,3-5 years,3
+29,Commercial associate,Commercial associate,High skill tech staff,5-10 years,4
+30,Commercial associate,Commercial associate,High skill tech staff,Under 1 year,1
+31,Commercial associate,Commercial associate,HR staff,1-3 years,2
+32,Commercial associate,Commercial associate,HR staff,10+ years,5
+33,Commercial associate,Commercial associate,HR staff,3-5 years,3
+34,Commercial associate,Commercial associate,HR staff,5-10 years,4
+35,Commercial associate,Commercial associate,HR staff,Under 1 year,1
+36,Commercial associate,Commercial associate,IT staff,1-3 years,2
+37,Commercial associate,Commercial associate,IT staff,10+ years,5
+38,Commercial associate,Commercial associate,IT staff,3-5 years,3
+39,Commercial associate,Commercial associate,IT staff,5-10 years,4
+40,Commercial associate,Commercial associate,IT staff,Under 1 year,1
+41,Commercial associate,Commercial associate,Laborers,1-3 years,2
+42,Commercial associate,Commercial associate,Laborers,10+ years,5
+43,Commercial associate,Commercial associate,Laborers,3-5 years,3
+44,Commercial associate,Commercial associate,Laborers,5-10 years,4
+45,Commercial associate,Commercial associate,Laborers,Under 1 year,1
+46,Commercial associate,Commercial associate,Low-skill Laborers,1-3 years,2
+47,Commercial associate,Commercial associate,Low-skill Laborers,10+ years,5
+48,Commercial associate,Commercial associate,Low-skill Laborers,3-5 years,3
+49,Commercial associate,Commercial associate,Low-skill Laborers,5-10 years,4
+50,Commercial associate,Commercial associate,Low-skill Laborers,Under 1 year,1
+51,Commercial associate,Commercial associate,Managers,1-3 years,2
+52,Commercial associate,Commercial associate,Managers,10+ years,5
+53,Commercial associate,Commercial associate,Managers,3-5 years,3
+54,Commercial associate,Commercial associate,Managers,5-10 years,4
+55,Commercial associate,Commercial associate,Managers,Under 1 year,1
+56,Commercial associate,Commercial associate,Medicine staff,1-3 years,2
+57,Commercial associate,Commercial associate,Medicine staff,10+ years,5
+58,Commercial associate,Commercial associate,Medicine staff,3-5 years,3
+59,Commercial associate,Commercial associate,Medicine staff,5-10 years,4
+60,Commercial associate,Commercial associate,Medicine staff,Under 1 year,1
+61,Commercial associate,Commercial associate,Not reported,1-3 years,2
+62,Commercial associate,Commercial associate,Not reported,10+ years,5
+63,Commercial associate,Commercial associate,Not reported,3-5 years,3
+64,Commercial associate,Commercial associate,Not reported,5-10 years,4
+65,Commercial associate,Commercial associate,Not reported,Under 1 year,1
+66,Commercial associate,Commercial associate,Private service staff,1-3 years,2
+67,Commercial associate,Commercial associate,Private service staff,10+ years,5
+68,Commercial associate,Commercial associate,Private service staff,3-5 years,3
+69,Commercial associate,Commercial associate,Private service staff,5-10 years,4
+70,Commercial associate,Commercial associate,Private service staff,Under 1 year,1
+71,Commercial associate,Commercial associate,Realty agents,1-3 years,2
+72,Commercial associate,Commercial associate,Realty agents,10+ years,5
+73,Commercial associate,Commercial associate,Realty agents,3-5 years,3
+74,Commercial associate,Commercial associate,Realty agents,5-10 years,4
+75,Commercial associate,Commercial associate,Realty agents,Under 1 year,1
+76,Commercial associate,Commercial associate,Sales staff,1-3 years,2
+77,Commercial associate,Commercial associate,Sales staff,10+ years,5
+78,Commercial associate,Commercial associate,Sales staff,3-5 years,3
+79,Commercial associate,Commercial associate,Sales staff,5-10 years,4
+80,Commercial associate,Commercial associate,Sales staff,Under 1 year,1
+81,Commercial associate,Commercial associate,Secretaries,1-3 years,2
+82,Commercial associate,Commercial associate,Secretaries,10+ years,5
+83,Commercial associate,Commercial associate,Secretaries,3-5 years,3
+84,Commercial associate,Commercial associate,Secretaries,5-10 years,4
+85,Commercial associate,Commercial associate,Secretaries,Under 1 year,1
+86,Commercial associate,Commercial associate,Security staff,1-3 years,2
+87,Commercial associate,Commercial associate,Security staff,10+ years,5
+88,Commercial associate,Commercial associate,Security staff,3-5 years,3
+89,Commercial associate,Commercial associate,Security staff,5-10 years,4
+90,Commercial associate,Commercial associate,Security staff,Under 1 year,1
+91,Commercial associate,Commercial associate,Waiters/barmen staff,1-3 years,2
+92,Commercial associate,Commercial associate,Waiters/barmen staff,10+ years,5
+93,Commercial associate,Commercial associate,Waiters/barmen staff,3-5 years,3
+94,Commercial associate,Commercial associate,Waiters/barmen staff,5-10 years,4
+95,Commercial associate,Commercial associate,Waiters/barmen staff,Under 1 year,1
+96,Other,Businessman,Core staff,5-10 years,4
+97,Other,Businessman,Managers,10+ years,5
+98,Other,Businessman,Managers,3-5 years,3
+99,Other,Businessman,Managers,5-10 years,4
+100,Other,Businessman,Not reported,1-3 years,2
+101,Other,Businessman,Not reported,3-5 years,3
+102,Other,Maternity leave,Accountants,3-5 years,3
+103,Other,Maternity leave,Core staff,3-5 years,3
+104,Other,Maternity leave,Core staff,5-10 years,4
+105,Other,Maternity leave,Laborers,5-10 years,4
+106,Other,Maternity leave,Not reported,10+ years,5
+107,Other,Student,Accountants,10+ years,5
+108,Other,Student,Core staff,10+ years,5
+109,Other,Student,Core staff,3-5 years,3
+110,Other,Student,Core staff,5-10 years,4
+111,Other,Student,Drivers,1-3 years,2
+112,Other,Student,Laborers,1-3 years,2
+113,Other,Student,Laborers,10+ years,5
+114,Other,Student,Laborers,5-10 years,4
+115,Other,Student,Laborers,Under 1 year,1
+116,Other,Student,Low-skill Laborers,Under 1 year,1
+117,Other,Student,Not reported,1-3 years,2
+118,Other,Student,Not reported,10+ years,5
+119,Other,Student,Not reported,3-5 years,3
+120,Other,Student,Not reported,5-10 years,4
+121,Other,Student,Waiters/barmen staff,10+ years,5
+122,Other,Unemployed,Not reported,Not reported,6
+123,Pensioner,Pensioner,Cleaning staff,Not reported,6
+124,Pensioner,Pensioner,Laborers,5-10 years,4
+125,Pensioner,Pensioner,Medicine staff,10+ years,5
+126,Pensioner,Pensioner,Not reported,10+ years,5
+127,Pensioner,Pensioner,Not reported,3-5 years,3
+128,Pensioner,Pensioner,Not reported,5-10 years,4
+129,Pensioner,Pensioner,Not reported,Not reported,6
+130,Pensioner,Pensioner,Sales staff,3-5 years,3
+131,State servant,State servant,Accountants,1-3 years,2
+132,State servant,State servant,Accountants,10+ years,5
+133,State servant,State servant,Accountants,3-5 years,3
+134,State servant,State servant,Accountants,5-10 years,4
+135,State servant,State servant,Accountants,Under 1 year,1
+136,State servant,State servant,Cleaning staff,1-3 years,2
+137,State servant,State servant,Cleaning staff,10+ years,5
+138,State servant,State servant,Cleaning staff,3-5 years,3
+139,State servant,State servant,Cleaning staff,5-10 years,4
+140,State servant,State servant,Cleaning staff,Under 1 year,1
+141,State servant,State servant,Cooking staff,1-3 years,2
+142,State servant,State servant,Cooking staff,10+ years,5
+143,State servant,State servant,Cooking staff,3-5 years,3
+144,State servant,State servant,Cooking staff,5-10 years,4
+145,State servant,State servant,Cooking staff,Under 1 year,1
+146,State servant,State servant,Core staff,1-3 years,2
+147,State servant,State servant,Core staff,10+ years,5
+148,State servant,State servant,Core staff,3-5 years,3
+149,State servant,State servant,Core staff,5-10 years,4
+150,State servant,State servant,Core staff,Under 1 year,1
+151,State servant,State servant,Drivers,1-3 years,2
+152,State servant,State servant,Drivers,10+ years,5
+153,State servant,State servant,Drivers,3-5 years,3
+154,State servant,State servant,Drivers,5-10 years,4
+155,State servant,State servant,Drivers,Under 1 year,1
+156,State servant,State servant,High skill tech staff,1-3 years,2
+157,State servant,State servant,High skill tech staff,10+ years,5
+158,State servant,State servant,High skill tech staff,3-5 years,3
+159,State servant,State servant,High skill tech staff,5-10 years,4
+160,State servant,State servant,High skill tech staff,Under 1 year,1
+161,State servant,State servant,HR staff,1-3 years,2
+162,State servant,State servant,HR staff,10+ years,5
+163,State servant,State servant,HR staff,3-5 years,3
+164,State servant,State servant,HR staff,5-10 years,4
+165,State servant,State servant,HR staff,Under 1 year,1
+166,State servant,State servant,IT staff,1-3 years,2
+167,State servant,State servant,IT staff,10+ years,5
+168,State servant,State servant,IT staff,3-5 years,3
+169,State servant,State servant,IT staff,5-10 years,4
+170,State servant,State servant,IT staff,Under 1 year,1
+171,State servant,State servant,Laborers,1-3 years,2
+172,State servant,State servant,Laborers,10+ years,5
+173,State servant,State servant,Laborers,3-5 years,3
+174,State servant,State servant,Laborers,5-10 years,4
+175,State servant,State servant,Laborers,Under 1 year,1
+176,State servant,State servant,Low-skill Laborers,1-3 years,2
+177,State servant,State servant,Low-skill Laborers,10+ years,5
+178,State servant,State servant,Low-skill Laborers,3-5 years,3
+179,State servant,State servant,Low-skill Laborers,5-10 years,4
+180,State servant,State servant,Low-skill Laborers,Under 1 year,1
+181,State servant,State servant,Managers,1-3 years,2
+182,State servant,State servant,Managers,10+ years,5
+183,State servant,State servant,Managers,3-5 years,3
+184,State servant,State servant,Managers,5-10 years,4
+185,State servant,State servant,Managers,Under 1 year,1
+186,State servant,State servant,Medicine staff,1-3 years,2
+187,State servant,State servant,Medicine staff,10+ years,5
+188,State servant,State servant,Medicine staff,3-5 years,3
+189,State servant,State servant,Medicine staff,5-10 years,4
+190,State servant,State servant,Medicine staff,Under 1 year,1
+191,State servant,State servant,Not reported,1-3 years,2
+192,State servant,State servant,Not reported,10+ years,5
+193,State servant,State servant,Not reported,3-5 years,3
+194,State servant,State servant,Not reported,5-10 years,4
+195,State servant,State servant,Not reported,Under 1 year,1
+196,State servant,State servant,Private service staff,1-3 years,2
+197,State servant,State servant,Private service staff,10+ years,5
+198,State servant,State servant,Private service staff,3-5 years,3
+199,State servant,State servant,Private service staff,5-10 years,4
+200,State servant,State servant,Private service staff,Under 1 year,1
+201,State servant,State servant,Realty agents,1-3 years,2
+202,State servant,State servant,Realty agents,10+ years,5
+203,State servant,State servant,Realty agents,3-5 years,3
+204,State servant,State servant,Realty agents,5-10 years,4
+205,State servant,State servant,Realty agents,Under 1 year,1
+206,State servant,State servant,Sales staff,1-3 years,2
+207,State servant,State servant,Sales staff,10+ years,5
+208,State servant,State servant,Sales staff,3-5 years,3
+209,State servant,State servant,Sales staff,5-10 years,4
+210,State servant,State servant,Sales staff,Under 1 year,1
+211,State servant,State servant,Secretaries,1-3 years,2
+212,State servant,State servant,Secretaries,10+ years,5
+213,State servant,State servant,Secretaries,3-5 years,3
+214,State servant,State servant,Secretaries,5-10 years,4
+215,State servant,State servant,Secretaries,Under 1 year,1
+216,State servant,State servant,Security staff,1-3 years,2
+217,State servant,State servant,Security staff,10+ years,5
+218,State servant,State servant,Security staff,3-5 years,3
+219,State servant,State servant,Security staff,5-10 years,4
+220,State servant,State servant,Security staff,Under 1 year,1
+221,State servant,State servant,Waiters/barmen staff,1-3 years,2
+222,State servant,State servant,Waiters/barmen staff,10+ years,5
+223,State servant,State servant,Waiters/barmen staff,3-5 years,3
+224,State servant,State servant,Waiters/barmen staff,5-10 years,4
+225,State servant,State servant,Waiters/barmen staff,Under 1 year,1
+226,Working,Working,Accountants,1-3 years,2
+227,Working,Working,Accountants,10+ years,5
+228,Working,Working,Accountants,3-5 years,3
+229,Working,Working,Accountants,5-10 years,4
+230,Working,Working,Accountants,Under 1 year,1
+231,Working,Working,Cleaning staff,1-3 years,2
+232,Working,Working,Cleaning staff,10+ years,5
+233,Working,Working,Cleaning staff,3-5 years,3
+234,Working,Working,Cleaning staff,5-10 years,4
+235,Working,Working,Cleaning staff,Under 1 year,1
+236,Working,Working,Cooking staff,1-3 years,2
+237,Working,Working,Cooking staff,10+ years,5
+238,Working,Working,Cooking staff,3-5 years,3
+239,Working,Working,Cooking staff,5-10 years,4
+240,Working,Working,Cooking staff,Under 1 year,1
+241,Working,Working,Core staff,1-3 years,2
+242,Working,Working,Core staff,10+ years,5
+243,Working,Working,Core staff,3-5 years,3
+244,Working,Working,Core staff,5-10 years,4
+245,Working,Working,Core staff,Under 1 year,1
+246,Working,Working,Drivers,1-3 years,2
+247,Working,Working,Drivers,10+ years,5
+248,Working,Working,Drivers,3-5 years,3
+249,Working,Working,Drivers,5-10 years,4
+250,Working,Working,Drivers,Under 1 year,1
+251,Working,Working,High skill tech staff,1-3 years,2
+252,Working,Working,High skill tech staff,10+ years,5
+253,Working,Working,High skill tech staff,3-5 years,3
+254,Working,Working,High skill tech staff,5-10 years,4
+255,Working,Working,High skill tech staff,Under 1 year,1
+256,Working,Working,HR staff,1-3 years,2
+257,Working,Working,HR staff,10+ years,5
+258,Working,Working,HR staff,3-5 years,3
+259,Working,Working,HR staff,5-10 years,4
+260,Working,Working,HR staff,Under 1 year,1
+261,Working,Working,IT staff,1-3 years,2
+262,Working,Working,IT staff,10+ years,5
+263,Working,Working,IT staff,3-5 years,3
+264,Working,Working,IT staff,5-10 years,4
+265,Working,Working,IT staff,Under 1 year,1
+266,Working,Working,Laborers,1-3 years,2
+267,Working,Working,Laborers,10+ years,5
+268,Working,Working,Laborers,3-5 years,3
+269,Working,Working,Laborers,5-10 years,4
+270,Working,Working,Laborers,Under 1 year,1
+271,Working,Working,Low-skill Laborers,1-3 years,2
+272,Working,Working,Low-skill Laborers,10+ years,5
+273,Working,Working,Low-skill Laborers,3-5 years,3
+274,Working,Working,Low-skill Laborers,5-10 years,4
+275,Working,Working,Low-skill Laborers,Under 1 year,1
+276,Working,Working,Managers,1-3 years,2
+277,Working,Working,Managers,10+ years,5
+278,Working,Working,Managers,3-5 years,3
+279,Working,Working,Managers,5-10 years,4
+280,Working,Working,Managers,Under 1 year,1
+281,Working,Working,Medicine staff,1-3 years,2
+282,Working,Working,Medicine staff,10+ years,5
+283,Working,Working,Medicine staff,3-5 years,3
+284,Working,Working,Medicine staff,5-10 years,4
+285,Working,Working,Medicine staff,Under 1 year,1
+286,Working,Working,Not reported,1-3 years,2
+287,Working,Working,Not reported,10+ years,5
+288,Working,Working,Not reported,3-5 years,3
+289,Working,Working,Not reported,5-10 years,4
+290,Working,Working,Not reported,Under 1 year,1
+291,Working,Working,Private service staff,1-3 years,2
+292,Working,Working,Private service staff,10+ years,5
+293,Working,Working,Private service staff,3-5 years,3
+294,Working,Working,Private service staff,5-10 years,4
+295,Working,Working,Private service staff,Under 1 year,1
+296,Working,Working,Realty agents,1-3 years,2
+297,Working,Working,Realty agents,10+ years,5
+298,Working,Working,Realty agents,3-5 years,3
+299,Working,Working,Realty agents,5-10 years,4
+300,Working,Working,Realty agents,Under 1 year,1
+301,Working,Working,Sales staff,1-3 years,2
+302,Working,Working,Sales staff,10+ years,5
+303,Working,Working,Sales staff,3-5 years,3
+304,Working,Working,Sales staff,5-10 years,4
+305,Working,Working,Sales staff,Under 1 year,1
+306,Working,Working,Secretaries,1-3 years,2
+307,Working,Working,Secretaries,10+ years,5
+308,Working,Working,Secretaries,3-5 years,3
+309,Working,Working,Secretaries,5-10 years,4
+310,Working,Working,Secretaries,Under 1 year,1
+311,Working,Working,Security staff,1-3 years,2
+312,Working,Working,Security staff,10+ years,5
+313,Working,Working,Security staff,3-5 years,3
+314,Working,Working,Security staff,5-10 years,4
+315,Working,Working,Security staff,Under 1 year,1
+316,Working,Working,Waiters/barmen staff,1-3 years,2
+317,Working,Working,Waiters/barmen staff,10+ years,5
+318,Working,Working,Waiters/barmen staff,3-5 years,3
+319,Working,Working,Waiters/barmen staff,5-10 years,4
+320,Working,Working,Waiters/barmen staff,Under 1 year,1
